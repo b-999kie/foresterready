@@ -126,6 +126,22 @@ main{ max-width:1000px; margin:0 auto; padding:30px 5vw calc(56px + env(safe-are
 
 .foot{ margin:26px 0 0; font-size:.78rem; color:rgba(207,217,198,.65); }
 
+/* UNIT TOOLS SUBMENU */
+.tools-h{ margin-top:34px; }
+.tool{
+    display:flex; align-items:center; gap:14px; padding:14px 16px 14px 20px; text-decoration:none; color:inherit; position:relative;
+    background:linear-gradient(160deg,#1a3323,var(--panel)); border:1px solid rgba(212,221,183,.22);
+    transition:border-color .18s ease,transform .18s ease;
+}
+.tool:before{ content:""; position:absolute; left:0; top:0; bottom:0; width:4px; background:var(--maroon); }
+.tool:hover,.tool:focus-visible{ border-color:rgba(212,221,183,.6); transform:translateY(-2px); }
+.tool:hover:before,.tool:focus-visible:before{ background:var(--light); }
+.tool .tname{ font-weight:800; font-size:1.05rem; }
+.tool .tdesc{ font-size:.85rem; color:var(--soft); }
+.tool .tag{ font-size:.62rem; font-weight:800; letter-spacing:.16rem; text-transform:uppercase; color:#e0b45a; border:1px solid #e0b45a; padding:2px 6px; margin-left:8px; vertical-align:middle; }
+.tool .go{ margin:0; padding:0; }
+.tool .grow{ flex:1; min-width:0; }
+
 @media (prefers-reduced-motion:reduce){
     .card,.dot{ animation:none; }
     .card,.card:hover,.go i{ transition:none; transform:none; }
@@ -204,6 +220,15 @@ main{ max-width:1000px; margin:0 auto; padding:30px 5vw calc(56px + env(safe-are
 </div>
 
 <p class="foot">Objectives open in SharePoint.</p>
+
+<h2 class="choose tools-h">Unit tools</h2>
+<div class="grid">
+<a class="tool" href="chat-polls.html">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 9v4M12 8v5M15 10v3"/></svg>
+<span class="grow"><span class="tname">Chat &amp; Polls</span><span class="tag">Mockup</span><br><span class="tdesc">Issue returns, see who's outstanding, chat by channel.</span></span>
+<span class="go"><i>&rarr;</i></span>
+</a>
+</div>
 </main>
 
 <script>
