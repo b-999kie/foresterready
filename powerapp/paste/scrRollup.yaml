@@ -1,0 +1,1485 @@
+- rolConRoot:
+    Control: GroupContainer@1.3.0
+    Variant: AutoLayout
+    Properties:
+      LayoutDirection: =If(nfWide, LayoutDirection.Horizontal, LayoutDirection.Vertical)
+      LayoutGap: =0
+      LayoutAlignItems: =LayoutAlignItems.Stretch
+      Fill: =clrPage
+      DropShadow: =DropShadow.None
+      BorderThickness: =0
+      PaddingTop: =0
+      PaddingRight: =0
+      PaddingBottom: =0
+      PaddingLeft: =0
+      X: =0
+      Y: =0
+      Width: =Parent.Width
+      Height: =Parent.Height
+    Children:
+    - rolConNavSide:
+        Control: GroupContainer@1.3.0
+        Variant: AutoLayout
+        Properties:
+          LayoutDirection: =LayoutDirection.Vertical
+          LayoutGap: =4
+          LayoutAlignItems: =LayoutAlignItems.Stretch
+          Fill: =clrDeep
+          DropShadow: =DropShadow.None
+          BorderThickness: =0
+          PaddingTop: =0
+          PaddingRight: =12
+          PaddingBottom: =20
+          PaddingLeft: =12
+          Width: =232
+          Visible: =nfWide
+        Children:
+        - rolConBrand:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Vertical
+              LayoutGap: =4
+              LayoutAlignItems: =LayoutAlignItems.Stretch
+              Fill: =Color.Transparent
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =24
+              PaddingRight: =10
+              PaddingBottom: =0
+              PaddingLeft: =10
+              Height: =110
+            Children:
+            - rolLblBrandUnit:
+                Control: Label@2.5.1
+                Properties:
+                  Text: ="CANADIAN ARMY RESERVE"
+                  Font: =Font.'Segoe UI'
+                  Size: =7.5
+                  Color: =clrLight
+                  FontWeight: =FontWeight.Bold
+                  Wrap: =true
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  AutoHeight: =true
+            - rolLblBrandName:
+                Control: Label@2.5.1
+                Properties:
+                  Text: ="FORESTER READY"
+                  Font: =Font.'Segoe UI'
+                  Size: =16
+                  Color: =Color.White
+                  FontWeight: =FontWeight.Bold
+                  Wrap: =true
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  AutoHeight: =true
+            - rolLblBrandSub:
+                Control: Label@2.5.1
+                Properties:
+                  Text: ="Chat & Polls"
+                  Font: =Font.'Segoe UI'
+                  Size: =9
+                  Color: =clrSoft
+                  FontWeight: =FontWeight.Normal
+                  Wrap: =true
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  AutoHeight: =true
+        - rolConSideChat:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Horizontal
+              LayoutGap: =6
+              LayoutAlignItems: =LayoutAlignItems.Center
+              Fill: =If(false, RGBA(212, 221, 183, 0.14), Color.Transparent)
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =8
+              PaddingBottom: =0
+              PaddingLeft: =8
+              Height: =46
+              Visible: =true
+              RadiusTopLeft: =8
+              RadiusTopRight: =8
+              RadiusBottomLeft: =8
+              RadiusBottomRight: =8
+            Children:
+            - rolIcoSideChat:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Icon: =Icon.Message
+                  Color: =clrSoft
+                  Height: =40
+                  Width: =40
+                  OnSelect: =Navigate(scrChat, ScreenTransition.None)
+                  PaddingTop: =9
+                  PaddingRight: =9
+                  PaddingBottom: =9
+                  PaddingLeft: =9
+            - rolLblSideChat:
+                Control: Label@2.5.1
+                Properties:
+                  Text: ="Chat"
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  Color: =clrSoft
+                  FontWeight: =FontWeight.Normal
+                  Wrap: =true
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  FillPortions: =1
+                  OnSelect: =Navigate(scrChat, ScreenTransition.None)
+                  VerticalAlign: =VerticalAlign.Middle
+        - rolConSideReturns:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Horizontal
+              LayoutGap: =6
+              LayoutAlignItems: =LayoutAlignItems.Center
+              Fill: =If(true, RGBA(212, 221, 183, 0.14), Color.Transparent)
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =8
+              PaddingBottom: =0
+              PaddingLeft: =8
+              Height: =46
+              Visible: =true
+              RadiusTopLeft: =8
+              RadiusTopRight: =8
+              RadiusBottomLeft: =8
+              RadiusBottomRight: =8
+            Children:
+            - rolIcoSideReturns:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Icon: =Icon.DockCheckProperties
+                  Color: =Color.White
+                  Height: =40
+                  Width: =40
+                  OnSelect: =Navigate(scrReturns, ScreenTransition.None)
+                  PaddingTop: =9
+                  PaddingRight: =9
+                  PaddingBottom: =9
+                  PaddingLeft: =9
+            - rolLblSideReturns:
+                Control: Label@2.5.1
+                Properties:
+                  Text: ="Returns"
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  Color: =Color.White
+                  FontWeight: =FontWeight.Bold
+                  Wrap: =true
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  FillPortions: =1
+                  OnSelect: =Navigate(scrReturns, ScreenTransition.None)
+                  VerticalAlign: =VerticalAlign.Middle
+            - rolConSideBadge:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =0
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =clrBadge
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  Width: =28
+                  Height: =20
+                  LayoutJustifyContent: =LayoutJustifyContent.Center
+                  RadiusTopLeft: =10.0
+                  RadiusTopRight: =10.0
+                  RadiusBottomLeft: =10.0
+                  RadiusBottomRight: =10.0
+                  Visible: =CountRows(Filter(colReturns As r, !(r.Status.Value = "Locked" || r.ClosesAt < Now()) && (IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = gblMe.ID)) || (gblMe.Role.Value = "Section comd" && r.ClosesAt < DateAdd(Now(), 3, TimeUnit.Days) && CountRows(Filter(colMembers As m, m.Section.Value = gblMe.Section.Value && IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = m.ID)))) > 0)))) > 0
+                  AlignInContainer: =AlignInContainer.Center
+                Children:
+                - rolConSideBadgeText:
+                    Control: Label@2.5.1
+                    Properties:
+                      Text: =CountRows(Filter(colReturns As r, !(r.Status.Value = "Locked" || r.ClosesAt < Now()) && (IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = gblMe.ID)) || (gblMe.Role.Value = "Section comd" && r.ClosesAt < DateAdd(Now(), 3, TimeUnit.Days) && CountRows(Filter(colMembers As m, m.Section.Value = gblMe.Section.Value && IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = m.ID)))) > 0))))
+                      Font: =Font.'Segoe UI'
+                      Size: =8
+                      Color: =Color.White
+                      FontWeight: =FontWeight.Bold
+                      Wrap: =false
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      Align: =Align.Center
+                      Height: =20
+        - rolConSideAdmin:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Horizontal
+              LayoutGap: =6
+              LayoutAlignItems: =LayoutAlignItems.Center
+              Fill: =If(false, RGBA(212, 221, 183, 0.14), Color.Transparent)
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =8
+              PaddingBottom: =0
+              PaddingLeft: =8
+              Height: =46
+              Visible: =gblMe.Role.Value = "Admin"
+              RadiusTopLeft: =8
+              RadiusTopRight: =8
+              RadiusBottomLeft: =8
+              RadiusBottomRight: =8
+            Children:
+            - rolIcoSideAdmin:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Icon: =Icon.Settings
+                  Color: =clrSoft
+                  Height: =40
+                  Width: =40
+                  OnSelect: =Navigate(scrAdmin, ScreenTransition.None)
+                  PaddingTop: =9
+                  PaddingRight: =9
+                  PaddingBottom: =9
+                  PaddingLeft: =9
+            - rolLblSideAdmin:
+                Control: Label@2.5.1
+                Properties:
+                  Text: ="Admin"
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  Color: =clrSoft
+                  FontWeight: =FontWeight.Normal
+                  Wrap: =true
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  FillPortions: =1
+                  OnSelect: =Navigate(scrAdmin, ScreenTransition.None)
+                  VerticalAlign: =VerticalAlign.Middle
+    - rolConMain:
+        Control: GroupContainer@1.3.0
+        Variant: AutoLayout
+        Properties:
+          LayoutDirection: =LayoutDirection.Vertical
+          LayoutGap: =0
+          LayoutAlignItems: =LayoutAlignItems.Stretch
+          Fill: =clrPage
+          DropShadow: =DropShadow.None
+          BorderThickness: =0
+          PaddingTop: =0
+          PaddingRight: =0
+          PaddingBottom: =0
+          PaddingLeft: =0
+          FillPortions: =1
+        Children:
+        - rolConHead:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Vertical
+              LayoutGap: =0
+              LayoutAlignItems: =LayoutAlignItems.Stretch
+              Fill: =clrArmy
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Height: =68
+            Children:
+            - rolConHeadRow:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Horizontal
+                  LayoutGap: =8
+                  LayoutAlignItems: =LayoutAlignItems.Center
+                  Fill: =Color.Transparent
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =0
+                  PaddingRight: =16
+                  PaddingBottom: =0
+                  PaddingLeft: =8
+                  Height: =64
+                Children:
+                - rolIcoBack:
+                    Control: Classic/Icon@2.5.0
+                    Properties:
+                      Icon: =Icon.ChevronLeft
+                      Color: =clrSoft
+                      Height: =44
+                      Width: =44
+                      OnSelect: =Navigate(scrReturns, ScreenTransition.None)
+                      Tooltip: ="Back"
+                      AccessibleLabel: ="Back"
+                      PaddingTop: =12
+                      PaddingRight: =12
+                      PaddingBottom: =12
+                      PaddingLeft: =12
+                - rolConHeadText:
+                    Control: GroupContainer@1.3.0
+                    Variant: AutoLayout
+                    Properties:
+                      LayoutDirection: =LayoutDirection.Vertical
+                      LayoutGap: =0
+                      LayoutAlignItems: =LayoutAlignItems.Stretch
+                      Fill: =Color.Transparent
+                      DropShadow: =DropShadow.None
+                      BorderThickness: =0
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      FillPortions: =1
+                      LayoutJustifyContent: =LayoutJustifyContent.Center
+                    Children:
+                    - rolLblTitle:
+                        Control: Label@2.5.1
+                        Properties:
+                          Text: =gblReturn.Title
+                          Font: =Font.'Segoe UI'
+                          Size: =13
+                          Color: =Color.White
+                          FontWeight: =FontWeight.Bold
+                          Wrap: =false
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          AutoHeight: =true
+                    - rolLblSub:
+                        Control: Label@2.5.1
+                        Properties:
+                          Text: =gblReturn.Owner & " · " & gblReturn.Audience
+                          Font: =Font.'Segoe UI'
+                          Size: =9
+                          Color: =clrSoft
+                          FontWeight: =FontWeight.Normal
+                          Wrap: =false
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          AutoHeight: =true
+            - rolRctRule:
+                Control: Rectangle@2.3.0
+                Properties:
+                  Fill: =clrMaroon
+                  BorderThickness: =0
+                  Height: =4
+        - rolConLock:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Horizontal
+              LayoutGap: =8
+              LayoutAlignItems: =LayoutAlignItems.Center
+              Fill: =clrLocked
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =16
+              PaddingBottom: =0
+              PaddingLeft: =16
+              Height: =44
+            Children:
+            - rolIcoLock:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Icon: =Icon.Lock
+                  Color: =clrStrong
+                  Height: =20
+                  Width: =20
+                  PaddingTop: =2
+                  PaddingRight: =2
+                  PaddingBottom: =2
+                  PaddingLeft: =2
+            - rolLblLock:
+                Control: Label@2.5.1
+                Properties:
+                  Text: =If(gblReturn.Status.Value = "Locked", "Locked " & Text(gblReturn.LockedAt, "ddd d mmm hh:mm"), (gblReturn.Status.Value = "Locked" || gblReturn.ClosesAt < Now()), "Closed " & Text(gblReturn.ClosesAt, "ddd d mmm hh:mm") & " · not locked yet", "Open · closes " & Text(gblReturn.ClosesAt, "ddd d mmm hh:mm"))
+                  Font: =Font.'Segoe UI'
+                  Size: =9.5
+                  Color: =clrStrong
+                  FontWeight: =FontWeight.Normal
+                  Wrap: =false
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  FillPortions: =1
+                  Height: =24
+            - rolBtnLock:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  Text: ="Lock now"
+                  OnSelect: |-
+                    =Patch(colReturns, gblReturn, Patch(Returns, LookUp(Returns, ID = gblReturn.ID), {Status: {Value: "Locked"}, LockedAt: Now()}));
+                    Set(gblReturn, LookUp(colReturns, ID = gblReturn.ID));
+                    Notify("Locked. Answers after this point are not counted.", NotificationType.Information)
+                  Font: =Font.'Segoe UI'
+                  Size: =9
+                  FontWeight: =FontWeight.Semibold
+                  Fill: =Color.White
+                  Color: =clrStrong
+                  BorderColor: =clrLine2
+                  BorderThickness: =1
+                  HoverFill: =ColorFade(Color.White, -10%)
+                  HoverColor: =clrStrong
+                  HoverBorderColor: =clrLine2
+                  PressedFill: =ColorFade(Color.White, -20%)
+                  PressedColor: =clrStrong
+                  PressedBorderColor: =clrLine2
+                  FocusedBorderColor: =clrArmy
+                  FocusedBorderThickness: =3
+                  Height: =32
+                  RadiusTopLeft: =16
+                  RadiusTopRight: =16
+                  RadiusBottomLeft: =16
+                  RadiusBottomRight: =16
+                  PaddingTop: =0
+                  PaddingRight: =12
+                  PaddingBottom: =0
+                  PaddingLeft: =12
+                  Width: =96
+                  Visible: =gblReturn.Status.Value <> "Locked" && gblReturn.Owner = gblMe.Title
+        - rolConBody:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Vertical
+              LayoutGap: =10
+              LayoutAlignItems: =LayoutAlignItems.Stretch
+              Fill: =Color.Transparent
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =14
+              PaddingRight: =16
+              PaddingBottom: =0
+              PaddingLeft: =16
+              FillPortions: =1
+              Width: =Min(Parent.Width, 820)
+              AlignInContainer: =AlignInContainer.Center
+            Children:
+            - rolConStats:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Horizontal
+                  LayoutGap: =8
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =Color.Transparent
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  Height: =74
+                Children:
+                - rolConStatA:
+                    Control: GroupContainer@1.3.0
+                    Variant: AutoLayout
+                    Properties:
+                      LayoutDirection: =LayoutDirection.Vertical
+                      LayoutGap: =0
+                      LayoutAlignItems: =LayoutAlignItems.Stretch
+                      Fill: =Color.White
+                      DropShadow: =DropShadow.None
+                      BorderThickness: =1
+                      PaddingTop: =10
+                      PaddingRight: =12
+                      PaddingBottom: =10
+                      PaddingLeft: =12
+                      BorderColor: =clrLine
+                      RadiusTopLeft: =14
+                      RadiusTopRight: =14
+                      RadiusBottomLeft: =14
+                      RadiusBottomRight: =14
+                      FillPortions: =1
+                      Height: =74
+                    Children:
+                    - rolLblStatA:
+                        Control: Label@2.5.1
+                        Properties:
+                          Text: =CountRows(Filter(Filter(colResponses, ReturnID = gblReturn.ID), OptionID = First(Sort(Filter(colOptions, ReturnID = gblReturn.ID), SortOrder)).ID))
+                          Font: =Font.'Segoe UI'
+                          Size: =20
+                          Color: =clrArmy
+                          FontWeight: =FontWeight.Bold
+                          Wrap: =false
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          Height: =36
+                    - rolLblStatAL:
+                        Control: Label@2.5.1
+                        Properties:
+                          Text: =First(Sort(Filter(colOptions, ReturnID = gblReturn.ID), SortOrder)).Title
+                          Font: =Font.'Segoe UI'
+                          Size: =9
+                          Color: =clrMuted
+                          FontWeight: =FontWeight.Normal
+                          Wrap: =false
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          Height: =18
+                - rolConStatB:
+                    Control: GroupContainer@1.3.0
+                    Variant: AutoLayout
+                    Properties:
+                      LayoutDirection: =LayoutDirection.Vertical
+                      LayoutGap: =0
+                      LayoutAlignItems: =LayoutAlignItems.Stretch
+                      Fill: =Color.White
+                      DropShadow: =DropShadow.None
+                      BorderThickness: =1
+                      PaddingTop: =10
+                      PaddingRight: =12
+                      PaddingBottom: =10
+                      PaddingLeft: =12
+                      BorderColor: =clrLine
+                      RadiusTopLeft: =14
+                      RadiusTopRight: =14
+                      RadiusBottomLeft: =14
+                      RadiusBottomRight: =14
+                      FillPortions: =1
+                      Height: =74
+                    Children:
+                    - rolLblStatB:
+                        Control: Label@2.5.1
+                        Properties:
+                          Text: =CountRows(Filter(colResponses, ReturnID = gblReturn.ID)) - CountRows(Filter(Filter(colResponses, ReturnID = gblReturn.ID), OptionID = First(Sort(Filter(colOptions, ReturnID = gblReturn.ID), SortOrder)).ID))
+                          Font: =Font.'Segoe UI'
+                          Size: =20
+                          Color: =clrText
+                          FontWeight: =FontWeight.Bold
+                          Wrap: =false
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          Height: =36
+                    - rolLblStatBL:
+                        Control: Label@2.5.1
+                        Properties:
+                          Text: ="Other answers"
+                          Font: =Font.'Segoe UI'
+                          Size: =9
+                          Color: =clrMuted
+                          FontWeight: =FontWeight.Normal
+                          Wrap: =false
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          Height: =18
+                - rolConStatC:
+                    Control: GroupContainer@1.3.0
+                    Variant: AutoLayout
+                    Properties:
+                      LayoutDirection: =LayoutDirection.Vertical
+                      LayoutGap: =0
+                      LayoutAlignItems: =LayoutAlignItems.Stretch
+                      Fill: =Color.White
+                      DropShadow: =DropShadow.None
+                      BorderThickness: =1
+                      PaddingTop: =10
+                      PaddingRight: =12
+                      PaddingBottom: =10
+                      PaddingLeft: =12
+                      BorderColor: =clrLine
+                      RadiusTopLeft: =14
+                      RadiusTopRight: =14
+                      RadiusBottomLeft: =14
+                      RadiusBottomRight: =14
+                      FillPortions: =1
+                      Height: =74
+                    Children:
+                    - rolLblStatC:
+                        Control: Label@2.5.1
+                        Properties:
+                          Text: =(CountRows(colMembers) - CountRows(Filter(colResponses, ReturnID = gblReturn.ID)))
+                          Font: =Font.'Segoe UI'
+                          Size: =20
+                          Color: =clrWarn
+                          FontWeight: =FontWeight.Bold
+                          Wrap: =false
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          Height: =36
+                    - rolLblStatCL:
+                        Control: Label@2.5.1
+                        Properties:
+                          Text: ="No answer"
+                          Font: =Font.'Segoe UI'
+                          Size: =9
+                          Color: =clrMuted
+                          FontWeight: =FontWeight.Normal
+                          Wrap: =false
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          Height: =18
+            - rolLblBehalf:
+                Control: Label@2.5.1
+                Properties:
+                  Text: =CountRows(Filter(Filter(colResponses, ReturnID = gblReturn.ID), !IsBlank(RecordedByID))) & " answers recorded on behalf by section commanders"
+                  Font: =Font.'Segoe UI'
+                  Size: =9
+                  Color: =clrMuted
+                  FontWeight: =FontWeight.Normal
+                  Wrap: =true
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  Height: =20
+            - rolConSeg:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Horizontal
+                  LayoutGap: =0
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =clrLocked
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =3
+                  PaddingRight: =3
+                  PaddingBottom: =3
+                  PaddingLeft: =3
+                  Height: =44
+                  RadiusTopLeft: =10
+                  RadiusTopRight: =10
+                  RadiusBottomLeft: =10
+                  RadiusBottomRight: =10
+                Children:
+                - rolBtnSegSection:
+                    Control: Classic/Button@2.2.0
+                    Properties:
+                      Text: ="By section"
+                      OnSelect: =Set(gblRollView, "section")
+                      Font: =Font.'Segoe UI'
+                      Size: =9.5
+                      FontWeight: =FontWeight.Semibold
+                      Fill: =If(gblRollView = "section", Color.White, Color.Transparent)
+                      Color: =If(gblRollView = "section", clrText, clrMuted)
+                      BorderColor: =Color.Transparent
+                      BorderThickness: =1
+                      HoverFill: =ColorFade(If(gblRollView = "section", Color.White, Color.Transparent), -10%)
+                      HoverColor: =clrText
+                      HoverBorderColor: =Color.Transparent
+                      PressedFill: =ColorFade(If(gblRollView = "section", Color.White, Color.Transparent), -20%)
+                      PressedColor: =clrText
+                      PressedBorderColor: =Color.Transparent
+                      FocusedBorderColor: =clrArmy
+                      FocusedBorderThickness: =3
+                      Height: =38
+                      RadiusTopLeft: =8
+                      RadiusTopRight: =8
+                      RadiusBottomLeft: =8
+                      RadiusBottomRight: =8
+                      PaddingTop: =0
+                      PaddingRight: =12
+                      PaddingBottom: =0
+                      PaddingLeft: =12
+                      FillPortions: =1
+                - rolBtnSegNames:
+                    Control: Classic/Button@2.2.0
+                    Properties:
+                      Text: ="Not " & Lower(First(Sort(Filter(colOptions, ReturnID = gblReturn.ID), SortOrder)).Title) & " / no answer"
+                      OnSelect: =Set(gblRollView, "names")
+                      Font: =Font.'Segoe UI'
+                      Size: =9.5
+                      FontWeight: =FontWeight.Semibold
+                      Fill: =If(gblRollView = "names", Color.White, Color.Transparent)
+                      Color: =If(gblRollView = "names", clrText, clrMuted)
+                      BorderColor: =Color.Transparent
+                      BorderThickness: =1
+                      HoverFill: =ColorFade(If(gblRollView = "names", Color.White, Color.Transparent), -10%)
+                      HoverColor: =clrText
+                      HoverBorderColor: =Color.Transparent
+                      PressedFill: =ColorFade(If(gblRollView = "names", Color.White, Color.Transparent), -20%)
+                      PressedColor: =clrText
+                      PressedBorderColor: =Color.Transparent
+                      FocusedBorderColor: =clrArmy
+                      FocusedBorderThickness: =3
+                      Height: =38
+                      RadiusTopLeft: =8
+                      RadiusTopRight: =8
+                      RadiusBottomLeft: =8
+                      RadiusBottomRight: =8
+                      PaddingTop: =0
+                      PaddingRight: =12
+                      PaddingBottom: =0
+                      PaddingLeft: =12
+                      FillPortions: =1
+            - rolConPanel:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =0
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =Color.White
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =1
+                  PaddingTop: =4
+                  PaddingRight: =10
+                  PaddingBottom: =4
+                  PaddingLeft: =10
+                  BorderColor: =clrLine
+                  RadiusTopLeft: =14
+                  RadiusTopRight: =14
+                  RadiusBottomLeft: =14
+                  RadiusBottomRight: =14
+                  FillPortions: =1
+                Children:
+                - rolConTable:
+                    Control: GroupContainer@1.3.0
+                    Variant: AutoLayout
+                    Properties:
+                      LayoutDirection: =LayoutDirection.Vertical
+                      LayoutGap: =0
+                      LayoutAlignItems: =LayoutAlignItems.Stretch
+                      Fill: =Color.Transparent
+                      DropShadow: =DropShadow.None
+                      BorderThickness: =0
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      Visible: =gblRollView = "section"
+                      Height: =71 + rolGalTable.Height
+                    Children:
+                    - rolConTHead:
+                        Control: GroupContainer@1.3.0
+                        Variant: AutoLayout
+                        Properties:
+                          LayoutDirection: =LayoutDirection.Horizontal
+                          LayoutGap: =0
+                          LayoutAlignItems: =LayoutAlignItems.Center
+                          Fill: =Color.Transparent
+                          DropShadow: =DropShadow.None
+                          BorderThickness: =0
+                          PaddingTop: =0
+                          PaddingRight: =6
+                          PaddingBottom: =0
+                          PaddingLeft: =6
+                          Height: =34
+                        Children:
+                        - rolLblHSect:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: ="Section"
+                              Font: =Font.'Segoe UI'
+                              Size: =9
+                              Color: =clrMuted
+                              FontWeight: =FontWeight.Semibold
+                              Wrap: =true
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              FillPortions: =1
+                              Height: =34
+                        - rolLblHFirst:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: =Left(First(Sort(Filter(colOptions, ReturnID = gblReturn.ID), SortOrder)).Title, 8)
+                              Font: =Font.'Segoe UI'
+                              Size: =9
+                              Color: =clrMuted
+                              FontWeight: =FontWeight.Normal
+                              Wrap: =false
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              Width: =64
+                              Height: =36
+                              Align: =Align.Right
+                        - rolLblHOther:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: ="Other"
+                              Font: =Font.'Segoe UI'
+                              Size: =9
+                              Color: =clrMuted
+                              FontWeight: =FontWeight.Normal
+                              Wrap: =false
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              Width: =56
+                              Height: =36
+                              Align: =Align.Right
+                        - rolLblHNone:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: ="No ans"
+                              Font: =Font.'Segoe UI'
+                              Size: =9
+                              Color: =clrMuted
+                              FontWeight: =FontWeight.Normal
+                              Wrap: =false
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              Width: =64
+                              Height: =36
+                              Align: =Align.Right
+                        - rolLblHStr:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: ="Str"
+                              Font: =Font.'Segoe UI'
+                              Size: =9
+                              Color: =clrMuted
+                              FontWeight: =FontWeight.Normal
+                              Wrap: =false
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              Width: =56
+                              Height: =36
+                              Align: =Align.Right
+                    - rolRctHeadLine:
+                        Control: Rectangle@2.3.0
+                        Properties:
+                          Fill: =clrHair
+                          BorderThickness: =0
+                          Height: =1
+                    - rolGalTable:
+                        Control: Gallery@2.15.0
+                        Variant: BrowseLayout_Vertical_TwoTextOneImageVariant_ver5.0
+                        Properties:
+                          Items: |-
+                            =ForAll(
+                                Sort(Distinct(colMembers, Section.Value), Value) As s,
+                                With(
+                                    {
+                                        ms: Filter(colMembers, Section.Value = s.Value),
+                                        rs: Filter(colResponses, ReturnID = gblReturn.ID && LookUp(colMembers, ID = MemberID).Section.Value = s.Value)
+                                    },
+                                    {
+                                        Section: s.Value,
+                                        Picked: CountRows(Filter(rs, OptionID = First(Sort(Filter(colOptions, ReturnID = gblReturn.ID), SortOrder)).ID)),
+                                        Other: CountRows(Filter(rs, OptionID <> First(Sort(Filter(colOptions, ReturnID = gblReturn.ID), SortOrder)).ID)),
+                                        NoAnswer: CountRows(ms) - CountRows(rs),
+                                        Strength: CountRows(ms)
+                                    }
+                                )
+                            )
+                          TemplateSize: =36
+                          TemplatePadding: =0
+                          WrapCount: =1
+                          ShowScrollbar: =false
+                          Fill: =Color.Transparent
+                          BorderThickness: =0
+                          Height: =CountRows(Self.AllItems) * 36
+                        Children:
+                        - rolConRow:
+                            Control: GroupContainer@1.3.0
+                            Variant: AutoLayout
+                            Properties:
+                              LayoutDirection: =LayoutDirection.Horizontal
+                              LayoutGap: =0
+                              LayoutAlignItems: =LayoutAlignItems.Center
+                              Fill: =Color.Transparent
+                              DropShadow: =DropShadow.None
+                              BorderThickness: =0
+                              PaddingTop: =0
+                              PaddingRight: =6
+                              PaddingBottom: =0
+                              PaddingLeft: =6
+                              X: =0
+                              Y: =0
+                              Width: =Parent.TemplateWidth
+                              Height: =36
+                            Children:
+                            - rolLblRowSect:
+                                Control: Label@2.5.1
+                                Properties:
+                                  Text: =ThisItem.Section
+                                  Font: =Font.'Segoe UI'
+                                  Size: =10
+                                  Color: =clrText
+                                  FontWeight: =FontWeight.Normal
+                                  Wrap: =false
+                                  PaddingTop: =0
+                                  PaddingRight: =0
+                                  PaddingBottom: =0
+                                  PaddingLeft: =0
+                                  FillPortions: =1
+                                  Height: =36
+                            - rolLblRowPicked:
+                                Control: Label@2.5.1
+                                Properties:
+                                  Text: =ThisItem.Picked
+                                  Font: =Font.'Segoe UI'
+                                  Size: =10
+                                  Color: =clrText
+                                  FontWeight: =FontWeight.Normal
+                                  Wrap: =false
+                                  PaddingTop: =0
+                                  PaddingRight: =0
+                                  PaddingBottom: =0
+                                  PaddingLeft: =0
+                                  Width: =64
+                                  Height: =36
+                                  Align: =Align.Right
+                            - rolLblRowOther:
+                                Control: Label@2.5.1
+                                Properties:
+                                  Text: =ThisItem.Other
+                                  Font: =Font.'Segoe UI'
+                                  Size: =10
+                                  Color: =clrText
+                                  FontWeight: =FontWeight.Normal
+                                  Wrap: =false
+                                  PaddingTop: =0
+                                  PaddingRight: =0
+                                  PaddingBottom: =0
+                                  PaddingLeft: =0
+                                  Width: =56
+                                  Height: =36
+                                  Align: =Align.Right
+                            - rolLblRowNoAnswer:
+                                Control: Label@2.5.1
+                                Properties:
+                                  Text: =ThisItem.NoAnswer
+                                  Font: =Font.'Segoe UI'
+                                  Size: =10
+                                  Color: =clrText
+                                  FontWeight: =FontWeight.Normal
+                                  Wrap: =false
+                                  PaddingTop: =0
+                                  PaddingRight: =0
+                                  PaddingBottom: =0
+                                  PaddingLeft: =0
+                                  Width: =64
+                                  Height: =36
+                                  Align: =Align.Right
+                            - rolLblRowStrength:
+                                Control: Label@2.5.1
+                                Properties:
+                                  Text: =ThisItem.Strength
+                                  Font: =Font.'Segoe UI'
+                                  Size: =10
+                                  Color: =clrText
+                                  FontWeight: =FontWeight.Normal
+                                  Wrap: =false
+                                  PaddingTop: =0
+                                  PaddingRight: =0
+                                  PaddingBottom: =0
+                                  PaddingLeft: =0
+                                  Width: =56
+                                  Height: =36
+                                  Align: =Align.Right
+                    - rolConTTotal:
+                        Control: GroupContainer@1.3.0
+                        Variant: AutoLayout
+                        Properties:
+                          LayoutDirection: =LayoutDirection.Horizontal
+                          LayoutGap: =0
+                          LayoutAlignItems: =LayoutAlignItems.Center
+                          Fill: =Color.Transparent
+                          DropShadow: =DropShadow.None
+                          BorderThickness: =0
+                          PaddingTop: =0
+                          PaddingRight: =6
+                          PaddingBottom: =0
+                          PaddingLeft: =6
+                          Height: =36
+                        Children:
+                        - rolLblTSect:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: ="B Coy"
+                              Font: =Font.'Segoe UI'
+                              Size: =10
+                              Color: =clrText
+                              FontWeight: =FontWeight.Bold
+                              Wrap: =true
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              FillPortions: =1
+                              Height: =36
+                        - rolLblTPicked:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: =Sum(rolgalTable.AllItems, Picked)
+                              Font: =Font.'Segoe UI'
+                              Size: =10
+                              Color: =clrText
+                              FontWeight: =FontWeight.Bold
+                              Wrap: =false
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              Width: =64
+                              Height: =36
+                              Align: =Align.Right
+                        - rolLblTOther:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: =Sum(rolgalTable.AllItems, Other)
+                              Font: =Font.'Segoe UI'
+                              Size: =10
+                              Color: =clrText
+                              FontWeight: =FontWeight.Bold
+                              Wrap: =false
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              Width: =56
+                              Height: =36
+                              Align: =Align.Right
+                        - rolLblTNoAnswer:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: =Sum(rolgalTable.AllItems, NoAnswer)
+                              Font: =Font.'Segoe UI'
+                              Size: =10
+                              Color: =clrText
+                              FontWeight: =FontWeight.Bold
+                              Wrap: =false
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              Width: =64
+                              Height: =36
+                              Align: =Align.Right
+                        - rolLblTStrength:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: =Sum(rolgalTable.AllItems, Strength)
+                              Font: =Font.'Segoe UI'
+                              Size: =10
+                              Color: =clrText
+                              FontWeight: =FontWeight.Bold
+                              Wrap: =false
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              Width: =56
+                              Height: =36
+                              Align: =Align.Right
+                - rolGalNames:
+                    Control: Gallery@2.15.0
+                    Variant: BrowseLayout_Vertical_TwoTextOneImageVariant_ver5.0
+                    Properties:
+                      Items: |-
+                        =ForAll(
+                            Filter(colMembers As m, LookUp(colResponses, ReturnID = gblReturn.ID && MemberID = m.ID).OptionID <> First(Sort(Filter(colOptions, ReturnID = gblReturn.ID), SortOrder)).ID) As m,
+                            With(
+                                {x: LookUp(colResponses, ReturnID = gblReturn.ID && MemberID = m.ID)},
+                                {
+                                    Title: m.Title,
+                                    Section: m.Section.Value,
+                                    Answer: If(IsBlank(x), "No answer", LookUp(colOptions, ID = x.OptionID, Title) & If(IsBlank(x.RecordedByID), "", "*"))
+                                }
+                            )
+                        )
+                      TemplateSize: =40
+                      TemplatePadding: =0
+                      WrapCount: =1
+                      ShowScrollbar: =true
+                      Fill: =Color.Transparent
+                      BorderThickness: =0
+                      FillPortions: =1
+                      Visible: =gblRollView = "names"
+                    Children:
+                    - rolConName:
+                        Control: GroupContainer@1.3.0
+                        Variant: AutoLayout
+                        Properties:
+                          LayoutDirection: =LayoutDirection.Horizontal
+                          LayoutGap: =0
+                          LayoutAlignItems: =LayoutAlignItems.Center
+                          Fill: =Color.Transparent
+                          DropShadow: =DropShadow.None
+                          BorderThickness: =0
+                          PaddingTop: =0
+                          PaddingRight: =4
+                          PaddingBottom: =0
+                          PaddingLeft: =4
+                          X: =0
+                          Y: =0
+                          Width: =Parent.TemplateWidth
+                          Height: =38
+                        Children:
+                        - rolLblName:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: =ThisItem.Title & "  ·  " & ThisItem.Section
+                              Font: =Font.'Segoe UI'
+                              Size: =10
+                              Color: =clrText
+                              FontWeight: =FontWeight.Normal
+                              Wrap: =false
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              FillPortions: =1
+                              Height: =38
+                        - rolLblNameAns:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: =ThisItem.Answer
+                              Font: =Font.'Segoe UI'
+                              Size: =10
+                              Color: =If(ThisItem.Answer = "No answer", clrWarn, clrStrong)
+                              FontWeight: =FontWeight.Bold
+                              Wrap: =false
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              Align: =Align.Right
+                              Width: =150
+                              Height: =38
+        - rolConDock:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Horizontal
+              LayoutGap: =8
+              LayoutAlignItems: =LayoutAlignItems.Stretch
+              Fill: =Color.White
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =12
+              PaddingRight: =16
+              PaddingBottom: =12
+              PaddingLeft: =16
+              Height: =72
+            Children:
+            - rolBtnCopy:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  Text: ="Copy as table"
+                  OnSelect: |-
+                    =Copy(
+                        "Section" & Char(9) & First(Sort(Filter(colOptions, ReturnID = gblReturn.ID), SortOrder)).Title & Char(9) & "Other" & Char(9) & "No answer" & Char(9) & "Strength" & Char(10) &
+                        Concat(rolGalTable.AllItems, Section & Char(9) & Picked & Char(9) & Other & Char(9) & NoAnswer & Char(9) & Strength, Char(10)) & Char(10) &
+                        "Total" & Char(9) & Sum(rolGalTable.AllItems, Picked) & Char(9) & Sum(rolGalTable.AllItems, Other) & Char(9) & Sum(rolGalTable.AllItems, NoAnswer) & Char(9) & Sum(rolGalTable.AllItems, Strength)
+                    );
+                    Notify("Table copied. Paste it into Excel or Teams.", NotificationType.Success)
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  FontWeight: =FontWeight.Semibold
+                  Fill: =clrArmy
+                  Color: =Color.White
+                  BorderColor: =clrArmy
+                  BorderThickness: =1
+                  HoverFill: =ColorFade(clrArmy, -10%)
+                  HoverColor: =Color.White
+                  HoverBorderColor: =clrArmy
+                  PressedFill: =ColorFade(clrArmy, -20%)
+                  PressedColor: =Color.White
+                  PressedBorderColor: =clrArmy
+                  FocusedBorderColor: =clrArmy
+                  FocusedBorderThickness: =3
+                  Height: =48
+                  RadiusTopLeft: =12
+                  RadiusTopRight: =12
+                  RadiusBottomLeft: =12
+                  RadiusBottomRight: =12
+                  PaddingTop: =0
+                  PaddingRight: =12
+                  PaddingBottom: =0
+                  PaddingLeft: =12
+                  FillPortions: =1
+            - rolBtnExcel:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  Text: ="Open in Excel"
+                  OnSelect: =Launch(gblSiteUrl & "/Lists/Responses/AllItems.aspx?FilterField1=ReturnID&FilterValue1=" & gblReturn.ID)
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  FontWeight: =FontWeight.Semibold
+                  Fill: =Color.White
+                  Color: =clrArmy
+                  BorderColor: =clrArmy
+                  BorderThickness: =2
+                  HoverFill: =ColorFade(Color.White, -10%)
+                  HoverColor: =clrArmy
+                  HoverBorderColor: =clrArmy
+                  PressedFill: =ColorFade(Color.White, -20%)
+                  PressedColor: =clrArmy
+                  PressedBorderColor: =clrArmy
+                  FocusedBorderColor: =clrArmy
+                  FocusedBorderThickness: =3
+                  Height: =48
+                  RadiusTopLeft: =12
+                  RadiusTopRight: =12
+                  RadiusBottomLeft: =12
+                  RadiusBottomRight: =12
+                  PaddingTop: =0
+                  PaddingRight: =12
+                  PaddingBottom: =0
+                  PaddingLeft: =12
+                  FillPortions: =1
+                  Tooltip: ="Opens the Responses list in SharePoint, filtered to this return. Use Export > Export to Excel there."
+    - rolConNavBottom:
+        Control: GroupContainer@1.3.0
+        Variant: AutoLayout
+        Properties:
+          LayoutDirection: =LayoutDirection.Vertical
+          LayoutGap: =0
+          LayoutAlignItems: =LayoutAlignItems.Stretch
+          Fill: =Color.White
+          DropShadow: =DropShadow.None
+          BorderThickness: =0
+          PaddingTop: =0
+          PaddingRight: =0
+          PaddingBottom: =0
+          PaddingLeft: =0
+          Height: =65
+          Visible: =!nfWide
+        Children:
+        - rolRctNavLine:
+            Control: Rectangle@2.3.0
+            Properties:
+              Fill: =clrLine
+              BorderThickness: =0
+              Height: =1
+        - rolConNavTabs:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Horizontal
+              LayoutGap: =0
+              LayoutAlignItems: =LayoutAlignItems.Stretch
+              Fill: =Color.White
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Height: =64
+            Children:
+            - rolConNavChat:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =0
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =Color.Transparent
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =6
+                  PaddingRight: =0
+                  PaddingBottom: =6
+                  PaddingLeft: =0
+                  FillPortions: =1
+                  Visible: =true
+                  LayoutJustifyContent: =LayoutJustifyContent.Center
+                Children:
+                - rolIcoNavChat:
+                    Control: Classic/Icon@2.5.0
+                    Properties:
+                      Icon: =Icon.Message
+                      Color: =clrMuted
+                      Height: =30
+                      Width: =30
+                      OnSelect: =Navigate(scrChat, ScreenTransition.None)
+                      PaddingTop: =4
+                      PaddingRight: =4
+                      PaddingBottom: =4
+                      PaddingLeft: =4
+                      AlignInContainer: =AlignInContainer.Center
+                - rolLblNavChat:
+                    Control: Label@2.5.1
+                    Properties:
+                      Text: ="Chat"
+                      Font: =Font.'Segoe UI'
+                      Size: =8.5
+                      Color: =clrMuted
+                      FontWeight: =FontWeight.Normal
+                      Wrap: =true
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      Align: =Align.Center
+                      Height: =18
+                      OnSelect: =Navigate(scrChat, ScreenTransition.None)
+            - rolConNavReturns:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =0
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =Color.Transparent
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =6
+                  PaddingRight: =0
+                  PaddingBottom: =6
+                  PaddingLeft: =0
+                  FillPortions: =1
+                  Visible: =true
+                  LayoutJustifyContent: =LayoutJustifyContent.Center
+                Children:
+                - rolIcoNavReturns:
+                    Control: Classic/Icon@2.5.0
+                    Properties:
+                      Icon: =Icon.DockCheckProperties
+                      Color: =clrArmy
+                      Height: =30
+                      Width: =30
+                      OnSelect: =Navigate(scrReturns, ScreenTransition.None)
+                      PaddingTop: =4
+                      PaddingRight: =4
+                      PaddingBottom: =4
+                      PaddingLeft: =4
+                      AlignInContainer: =AlignInContainer.Center
+                - rolLblNavReturns:
+                    Control: Label@2.5.1
+                    Properties:
+                      Text: ="Returns"
+                      Font: =Font.'Segoe UI'
+                      Size: =8.5
+                      Color: =clrArmy
+                      FontWeight: =FontWeight.Bold
+                      Wrap: =true
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      Align: =Align.Center
+                      Height: =18
+                      OnSelect: =Navigate(scrReturns, ScreenTransition.None)
+                - rolConNavBadge:
+                    Control: GroupContainer@1.3.0
+                    Variant: AutoLayout
+                    Properties:
+                      LayoutDirection: =LayoutDirection.Vertical
+                      LayoutGap: =0
+                      LayoutAlignItems: =LayoutAlignItems.Stretch
+                      Fill: =clrBadge
+                      DropShadow: =DropShadow.None
+                      BorderThickness: =0
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      Width: =26
+                      Height: =16
+                      LayoutJustifyContent: =LayoutJustifyContent.Center
+                      RadiusTopLeft: =8.0
+                      RadiusTopRight: =8.0
+                      RadiusBottomLeft: =8.0
+                      RadiusBottomRight: =8.0
+                      Visible: =CountRows(Filter(colReturns As r, !(r.Status.Value = "Locked" || r.ClosesAt < Now()) && (IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = gblMe.ID)) || (gblMe.Role.Value = "Section comd" && r.ClosesAt < DateAdd(Now(), 3, TimeUnit.Days) && CountRows(Filter(colMembers As m, m.Section.Value = gblMe.Section.Value && IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = m.ID)))) > 0)))) > 0
+                      AlignInContainer: =AlignInContainer.Center
+                    Children:
+                    - rolConNavBadgeText:
+                        Control: Label@2.5.1
+                        Properties:
+                          Text: =CountRows(Filter(colReturns As r, !(r.Status.Value = "Locked" || r.ClosesAt < Now()) && (IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = gblMe.ID)) || (gblMe.Role.Value = "Section comd" && r.ClosesAt < DateAdd(Now(), 3, TimeUnit.Days) && CountRows(Filter(colMembers As m, m.Section.Value = gblMe.Section.Value && IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = m.ID)))) > 0))))
+                          Font: =Font.'Segoe UI'
+                          Size: =7.5
+                          Color: =Color.White
+                          FontWeight: =FontWeight.Bold
+                          Wrap: =false
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          Align: =Align.Center
+                          Height: =16
+            - rolConNavAdmin:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =0
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =Color.Transparent
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =6
+                  PaddingRight: =0
+                  PaddingBottom: =6
+                  PaddingLeft: =0
+                  FillPortions: =1
+                  Visible: =gblMe.Role.Value = "Admin"
+                  LayoutJustifyContent: =LayoutJustifyContent.Center
+                Children:
+                - rolIcoNavAdmin:
+                    Control: Classic/Icon@2.5.0
+                    Properties:
+                      Icon: =Icon.Settings
+                      Color: =clrMuted
+                      Height: =30
+                      Width: =30
+                      OnSelect: =Navigate(scrAdmin, ScreenTransition.None)
+                      PaddingTop: =4
+                      PaddingRight: =4
+                      PaddingBottom: =4
+                      PaddingLeft: =4
+                      AlignInContainer: =AlignInContainer.Center
+                - rolLblNavAdmin:
+                    Control: Label@2.5.1
+                    Properties:
+                      Text: ="Admin"
+                      Font: =Font.'Segoe UI'
+                      Size: =8.5
+                      Color: =clrMuted
+                      FontWeight: =FontWeight.Normal
+                      Wrap: =true
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      Align: =Align.Center
+                      Height: =18
+                      OnSelect: =Navigate(scrAdmin, ScreenTransition.None)

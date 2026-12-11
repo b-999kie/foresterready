@@ -1,0 +1,1704 @@
+- retConRoot:
+    Control: GroupContainer@1.3.0
+    Variant: AutoLayout
+    Properties:
+      LayoutDirection: =If(nfWide, LayoutDirection.Horizontal, LayoutDirection.Vertical)
+      LayoutGap: =0
+      LayoutAlignItems: =LayoutAlignItems.Stretch
+      Fill: =clrPage
+      DropShadow: =DropShadow.None
+      BorderThickness: =0
+      PaddingTop: =0
+      PaddingRight: =0
+      PaddingBottom: =0
+      PaddingLeft: =0
+      X: =0
+      Y: =0
+      Width: =Parent.Width
+      Height: =Parent.Height
+    Children:
+    - retConNavSide:
+        Control: GroupContainer@1.3.0
+        Variant: AutoLayout
+        Properties:
+          LayoutDirection: =LayoutDirection.Vertical
+          LayoutGap: =4
+          LayoutAlignItems: =LayoutAlignItems.Stretch
+          Fill: =clrDeep
+          DropShadow: =DropShadow.None
+          BorderThickness: =0
+          PaddingTop: =0
+          PaddingRight: =12
+          PaddingBottom: =20
+          PaddingLeft: =12
+          Width: =232
+          Visible: =nfWide
+        Children:
+        - retConBrand:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Vertical
+              LayoutGap: =4
+              LayoutAlignItems: =LayoutAlignItems.Stretch
+              Fill: =Color.Transparent
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =24
+              PaddingRight: =10
+              PaddingBottom: =0
+              PaddingLeft: =10
+              Height: =110
+            Children:
+            - retLblBrandUnit:
+                Control: Label@2.5.1
+                Properties:
+                  Text: ="CANADIAN ARMY RESERVE"
+                  Font: =Font.'Segoe UI'
+                  Size: =7.5
+                  Color: =clrLight
+                  FontWeight: =FontWeight.Bold
+                  Wrap: =true
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  AutoHeight: =true
+            - retLblBrandName:
+                Control: Label@2.5.1
+                Properties:
+                  Text: ="FORESTER READY"
+                  Font: =Font.'Segoe UI'
+                  Size: =16
+                  Color: =Color.White
+                  FontWeight: =FontWeight.Bold
+                  Wrap: =true
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  AutoHeight: =true
+            - retLblBrandSub:
+                Control: Label@2.5.1
+                Properties:
+                  Text: ="Chat & Polls"
+                  Font: =Font.'Segoe UI'
+                  Size: =9
+                  Color: =clrSoft
+                  FontWeight: =FontWeight.Normal
+                  Wrap: =true
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  AutoHeight: =true
+        - retConSideChat:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Horizontal
+              LayoutGap: =6
+              LayoutAlignItems: =LayoutAlignItems.Center
+              Fill: =If(false, RGBA(212, 221, 183, 0.14), Color.Transparent)
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =8
+              PaddingBottom: =0
+              PaddingLeft: =8
+              Height: =46
+              Visible: =true
+              RadiusTopLeft: =8
+              RadiusTopRight: =8
+              RadiusBottomLeft: =8
+              RadiusBottomRight: =8
+            Children:
+            - retIcoSideChat:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Icon: =Icon.Message
+                  Color: =clrSoft
+                  Height: =40
+                  Width: =40
+                  OnSelect: =Navigate(scrChat, ScreenTransition.None)
+                  PaddingTop: =9
+                  PaddingRight: =9
+                  PaddingBottom: =9
+                  PaddingLeft: =9
+            - retLblSideChat:
+                Control: Label@2.5.1
+                Properties:
+                  Text: ="Chat"
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  Color: =clrSoft
+                  FontWeight: =FontWeight.Normal
+                  Wrap: =true
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  FillPortions: =1
+                  OnSelect: =Navigate(scrChat, ScreenTransition.None)
+                  VerticalAlign: =VerticalAlign.Middle
+        - retConSideReturns:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Horizontal
+              LayoutGap: =6
+              LayoutAlignItems: =LayoutAlignItems.Center
+              Fill: =If(true, RGBA(212, 221, 183, 0.14), Color.Transparent)
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =8
+              PaddingBottom: =0
+              PaddingLeft: =8
+              Height: =46
+              Visible: =true
+              RadiusTopLeft: =8
+              RadiusTopRight: =8
+              RadiusBottomLeft: =8
+              RadiusBottomRight: =8
+            Children:
+            - retIcoSideReturns:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Icon: =Icon.DockCheckProperties
+                  Color: =Color.White
+                  Height: =40
+                  Width: =40
+                  OnSelect: =Navigate(scrReturns, ScreenTransition.None)
+                  PaddingTop: =9
+                  PaddingRight: =9
+                  PaddingBottom: =9
+                  PaddingLeft: =9
+            - retLblSideReturns:
+                Control: Label@2.5.1
+                Properties:
+                  Text: ="Returns"
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  Color: =Color.White
+                  FontWeight: =FontWeight.Bold
+                  Wrap: =true
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  FillPortions: =1
+                  OnSelect: =Navigate(scrReturns, ScreenTransition.None)
+                  VerticalAlign: =VerticalAlign.Middle
+            - retConSideBadge:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =0
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =clrBadge
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  Width: =28
+                  Height: =20
+                  LayoutJustifyContent: =LayoutJustifyContent.Center
+                  RadiusTopLeft: =10.0
+                  RadiusTopRight: =10.0
+                  RadiusBottomLeft: =10.0
+                  RadiusBottomRight: =10.0
+                  Visible: =CountRows(Filter(colReturns As r, !(r.Status.Value = "Locked" || r.ClosesAt < Now()) && (IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = gblMe.ID)) || (gblMe.Role.Value = "Section comd" && r.ClosesAt < DateAdd(Now(), 3, TimeUnit.Days) && CountRows(Filter(colMembers As m, m.Section.Value = gblMe.Section.Value && IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = m.ID)))) > 0)))) > 0
+                  AlignInContainer: =AlignInContainer.Center
+                Children:
+                - retConSideBadgeText:
+                    Control: Label@2.5.1
+                    Properties:
+                      Text: =CountRows(Filter(colReturns As r, !(r.Status.Value = "Locked" || r.ClosesAt < Now()) && (IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = gblMe.ID)) || (gblMe.Role.Value = "Section comd" && r.ClosesAt < DateAdd(Now(), 3, TimeUnit.Days) && CountRows(Filter(colMembers As m, m.Section.Value = gblMe.Section.Value && IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = m.ID)))) > 0))))
+                      Font: =Font.'Segoe UI'
+                      Size: =8
+                      Color: =Color.White
+                      FontWeight: =FontWeight.Bold
+                      Wrap: =false
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      Align: =Align.Center
+                      Height: =20
+        - retConSideAdmin:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Horizontal
+              LayoutGap: =6
+              LayoutAlignItems: =LayoutAlignItems.Center
+              Fill: =If(false, RGBA(212, 221, 183, 0.14), Color.Transparent)
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =8
+              PaddingBottom: =0
+              PaddingLeft: =8
+              Height: =46
+              Visible: =gblMe.Role.Value = "Admin"
+              RadiusTopLeft: =8
+              RadiusTopRight: =8
+              RadiusBottomLeft: =8
+              RadiusBottomRight: =8
+            Children:
+            - retIcoSideAdmin:
+                Control: Classic/Icon@2.5.0
+                Properties:
+                  Icon: =Icon.Settings
+                  Color: =clrSoft
+                  Height: =40
+                  Width: =40
+                  OnSelect: =Navigate(scrAdmin, ScreenTransition.None)
+                  PaddingTop: =9
+                  PaddingRight: =9
+                  PaddingBottom: =9
+                  PaddingLeft: =9
+            - retLblSideAdmin:
+                Control: Label@2.5.1
+                Properties:
+                  Text: ="Admin"
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  Color: =clrSoft
+                  FontWeight: =FontWeight.Normal
+                  Wrap: =true
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  FillPortions: =1
+                  OnSelect: =Navigate(scrAdmin, ScreenTransition.None)
+                  VerticalAlign: =VerticalAlign.Middle
+    - retConMain:
+        Control: GroupContainer@1.3.0
+        Variant: AutoLayout
+        Properties:
+          LayoutDirection: =LayoutDirection.Vertical
+          LayoutGap: =0
+          LayoutAlignItems: =LayoutAlignItems.Stretch
+          Fill: =clrPage
+          DropShadow: =DropShadow.None
+          BorderThickness: =0
+          PaddingTop: =0
+          PaddingRight: =0
+          PaddingBottom: =0
+          PaddingLeft: =0
+          FillPortions: =1
+        Children:
+        - retConHead:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Vertical
+              LayoutGap: =0
+              LayoutAlignItems: =LayoutAlignItems.Stretch
+              Fill: =clrArmy
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Height: =104 + retGalTemplates.Height
+            Children:
+            - retConHeadIn:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =4
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =Color.Transparent
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =14
+                  PaddingRight: =16
+                  PaddingBottom: =12
+                  PaddingLeft: =16
+                  Height: =100 + retGalTemplates.Height
+                Children:
+                - retConHeadRow:
+                    Control: GroupContainer@1.3.0
+                    Variant: AutoLayout
+                    Properties:
+                      LayoutDirection: =LayoutDirection.Horizontal
+                      LayoutGap: =10
+                      LayoutAlignItems: =LayoutAlignItems.Center
+                      Fill: =Color.Transparent
+                      DropShadow: =DropShadow.None
+                      BorderThickness: =0
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      Height: =44
+                    Children:
+                    - retLblTitle:
+                        Control: Label@2.5.1
+                        Properties:
+                          Text: ="Returns"
+                          Font: =Font.'Segoe UI'
+                          Size: =17
+                          Color: =Color.White
+                          FontWeight: =FontWeight.Bold
+                          Wrap: =true
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          FillPortions: =1
+                          Height: =40
+                    - retBtnNew:
+                        Control: Classic/Button@2.2.0
+                        Properties:
+                          Text: ="+  New return"
+                          OnSelect: =Set(gblNewTpl, Blank()); Set(gblNewKind, "Poll"); Set(gblNewDays, 2); Set(gblShowNew, true)
+                          Font: =Font.'Segoe UI'
+                          Size: =10
+                          FontWeight: =FontWeight.Bold
+                          Fill: =clrLight
+                          Color: =clrDeep
+                          BorderColor: =clrLight
+                          BorderThickness: =1
+                          HoverFill: =ColorFade(clrLight, -10%)
+                          HoverColor: =clrDeep
+                          HoverBorderColor: =clrLight
+                          PressedFill: =ColorFade(clrLight, -20%)
+                          PressedColor: =clrDeep
+                          PressedBorderColor: =clrLight
+                          FocusedBorderColor: =clrArmy
+                          FocusedBorderThickness: =3
+                          Height: =40
+                          RadiusTopLeft: =20
+                          RadiusTopRight: =20
+                          RadiusBottomLeft: =20
+                          RadiusBottomRight: =20
+                          PaddingTop: =0
+                          PaddingRight: =12
+                          PaddingBottom: =0
+                          PaddingLeft: =12
+                          Width: =150
+                - retLblTplHint:
+                    Control: Label@2.5.1
+                    Properties:
+                      Text: ="Issue from a template"
+                      Font: =Font.'Segoe UI'
+                      Size: =9
+                      Color: =clrSoft
+                      FontWeight: =FontWeight.Normal
+                      Wrap: =true
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      Height: =22
+                - retGalTemplates:
+                    Control: Gallery@2.15.0
+                    Variant: BrowseLayout_Vertical_TwoTextOneImageVariant_ver5.0
+                    Properties:
+                      Items: |-
+                        =Table(
+                            {Name: "Availability", Kind: "Return", Title: "Availability — ", Options: "Available all weekend" & Char(10) & "Saturday only" & Char(10) & "Sunday only" & Char(10) & "Not available"},
+                            {Name: "Meal count", Kind: "Return", Title: "Meal count — ", Options: "Eating" & Char(10) & "Not eating"},
+                            {Name: "Kit sizes", Kind: "Report", Title: "Kit sizes — ", Options: "Submitted"},
+                            {Name: "Contact check", Kind: "Return", Title: "Contact details check — ", Options: "Details confirmed" & Char(10) & "Details changed"}
+                        )
+                      TemplateSize: =40
+                      TemplatePadding: =0
+                      WrapCount: =If(Parent.Width >= 560, 4, 2)
+                      ShowScrollbar: =false
+                      Fill: =Color.Transparent
+                      BorderThickness: =0
+                      Height: =If(Parent.Width >= 560, 40, 80)
+                    Children:
+                    - retBtnTemplate:
+                        Control: Classic/Button@2.2.0
+                        Properties:
+                          Text: =ThisItem.Name
+                          OnSelect: =Set(gblNewTpl, ThisItem); Set(gblNewKind, ThisItem.Kind); Set(gblNewDays, 2); Set(gblShowNew, true)
+                          Font: =Font.'Segoe UI'
+                          Size: =9.5
+                          FontWeight: =FontWeight.Semibold
+                          Fill: =RGBA(0, 0, 0, 0.22)
+                          Color: =Color.White
+                          BorderColor: =RGBA(212, 221, 183, 0.45)
+                          BorderThickness: =1
+                          HoverFill: =ColorFade(RGBA(0, 0, 0, 0.22), -10%)
+                          HoverColor: =Color.White
+                          HoverBorderColor: =RGBA(212, 221, 183, 0.45)
+                          PressedFill: =ColorFade(RGBA(0, 0, 0, 0.22), -20%)
+                          PressedColor: =Color.White
+                          PressedBorderColor: =RGBA(212, 221, 183, 0.45)
+                          FocusedBorderColor: =clrArmy
+                          FocusedBorderThickness: =3
+                          Height: =34
+                          RadiusTopLeft: =17
+                          RadiusTopRight: =17
+                          RadiusBottomLeft: =17
+                          RadiusBottomRight: =17
+                          PaddingTop: =0
+                          PaddingRight: =12
+                          PaddingBottom: =0
+                          PaddingLeft: =12
+                          X: =0
+                          Y: =3
+                          Width: =Parent.TemplateWidth - 8
+            - retRctRule:
+                Control: Rectangle@2.3.0
+                Properties:
+                  Fill: =clrMaroon
+                  BorderThickness: =0
+                  Height: =4
+        - retConTabs:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Vertical
+              LayoutGap: =0
+              LayoutAlignItems: =LayoutAlignItems.Stretch
+              Fill: =Color.White
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Height: =50
+            Children:
+            - retConTabBtns:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Horizontal
+                  LayoutGap: =0
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =Color.Transparent
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  Height: =46
+                Children:
+                - retBtnTabTodo:
+                    Control: Classic/Button@2.2.0
+                    Properties:
+                      Text: ="To do (" & CountRows(Filter(colReturns As r, !(r.Status.Value = "Locked" || r.ClosesAt < Now()) && (IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = gblMe.ID)) || (gblMe.Role.Value = "Section comd" && r.ClosesAt < DateAdd(Now(), 3, TimeUnit.Days) && CountRows(Filter(colMembers As m, m.Section.Value = gblMe.Section.Value && IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = m.ID)))) > 0)))) & ")"
+                      OnSelect: =Set(gblTab, "todo")
+                      Font: =Font.'Segoe UI'
+                      Size: =11
+                      FontWeight: =If(gblTab = "todo", FontWeight.Bold, FontWeight.Normal)
+                      Fill: =Color.White
+                      Color: =If(gblTab = "todo", clrArmy, clrMuted)
+                      BorderColor: =Color.White
+                      BorderThickness: =1
+                      HoverFill: =clrHair
+                      HoverColor: =If(gblTab = "todo", clrArmy, clrMuted)
+                      HoverBorderColor: =Color.White
+                      PressedFill: =clrTint
+                      PressedColor: =If(gblTab = "todo", clrArmy, clrMuted)
+                      PressedBorderColor: =Color.White
+                      FocusedBorderColor: =clrArmy
+                      FocusedBorderThickness: =3
+                      Height: =46
+                      RadiusTopLeft: =0
+                      RadiusTopRight: =0
+                      RadiusBottomLeft: =0
+                      RadiusBottomRight: =0
+                      PaddingTop: =0
+                      PaddingRight: =12
+                      PaddingBottom: =0
+                      PaddingLeft: =12
+                      FillPortions: =1
+                - retBtnTabOpen:
+                    Control: Classic/Button@2.2.0
+                    Properties:
+                      Text: ="Open"
+                      OnSelect: =Set(gblTab, "open")
+                      Font: =Font.'Segoe UI'
+                      Size: =11
+                      FontWeight: =If(gblTab = "open", FontWeight.Bold, FontWeight.Normal)
+                      Fill: =Color.White
+                      Color: =If(gblTab = "open", clrArmy, clrMuted)
+                      BorderColor: =Color.White
+                      BorderThickness: =1
+                      HoverFill: =clrHair
+                      HoverColor: =If(gblTab = "open", clrArmy, clrMuted)
+                      HoverBorderColor: =Color.White
+                      PressedFill: =clrTint
+                      PressedColor: =If(gblTab = "open", clrArmy, clrMuted)
+                      PressedBorderColor: =Color.White
+                      FocusedBorderColor: =clrArmy
+                      FocusedBorderThickness: =3
+                      Height: =46
+                      RadiusTopLeft: =0
+                      RadiusTopRight: =0
+                      RadiusBottomLeft: =0
+                      RadiusBottomRight: =0
+                      PaddingTop: =0
+                      PaddingRight: =12
+                      PaddingBottom: =0
+                      PaddingLeft: =12
+                      FillPortions: =1
+                - retBtnTabLocked:
+                    Control: Classic/Button@2.2.0
+                    Properties:
+                      Text: ="Locked"
+                      OnSelect: =Set(gblTab, "locked")
+                      Font: =Font.'Segoe UI'
+                      Size: =11
+                      FontWeight: =If(gblTab = "locked", FontWeight.Bold, FontWeight.Normal)
+                      Fill: =Color.White
+                      Color: =If(gblTab = "locked", clrArmy, clrMuted)
+                      BorderColor: =Color.White
+                      BorderThickness: =1
+                      HoverFill: =clrHair
+                      HoverColor: =If(gblTab = "locked", clrArmy, clrMuted)
+                      HoverBorderColor: =Color.White
+                      PressedFill: =clrTint
+                      PressedColor: =If(gblTab = "locked", clrArmy, clrMuted)
+                      PressedBorderColor: =Color.White
+                      FocusedBorderColor: =clrArmy
+                      FocusedBorderThickness: =3
+                      Height: =46
+                      RadiusTopLeft: =0
+                      RadiusTopRight: =0
+                      RadiusBottomLeft: =0
+                      RadiusBottomRight: =0
+                      PaddingTop: =0
+                      PaddingRight: =12
+                      PaddingBottom: =0
+                      PaddingLeft: =12
+                      FillPortions: =1
+                - retBtnTabMine:
+                    Control: Classic/Button@2.2.0
+                    Properties:
+                      Text: ="Mine"
+                      OnSelect: =Set(gblTab, "mine")
+                      Font: =Font.'Segoe UI'
+                      Size: =11
+                      FontWeight: =If(gblTab = "mine", FontWeight.Bold, FontWeight.Normal)
+                      Fill: =Color.White
+                      Color: =If(gblTab = "mine", clrArmy, clrMuted)
+                      BorderColor: =Color.White
+                      BorderThickness: =1
+                      HoverFill: =clrHair
+                      HoverColor: =If(gblTab = "mine", clrArmy, clrMuted)
+                      HoverBorderColor: =Color.White
+                      PressedFill: =clrTint
+                      PressedColor: =If(gblTab = "mine", clrArmy, clrMuted)
+                      PressedBorderColor: =Color.White
+                      FocusedBorderColor: =clrArmy
+                      FocusedBorderThickness: =3
+                      Height: =46
+                      RadiusTopLeft: =0
+                      RadiusTopRight: =0
+                      RadiusBottomLeft: =0
+                      RadiusBottomRight: =0
+                      PaddingTop: =0
+                      PaddingRight: =12
+                      PaddingBottom: =0
+                      PaddingLeft: =12
+                      FillPortions: =1
+            - retConTabLines:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Horizontal
+                  LayoutGap: =0
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =Color.Transparent
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =0
+                  PaddingRight: =0
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  Height: =3
+                Children:
+                - retRctTabTodo:
+                    Control: Rectangle@2.3.0
+                    Properties:
+                      Fill: =If(gblTab = "todo", clrArmy, Color.Transparent)
+                      BorderThickness: =0
+                      Height: =3
+                      FillPortions: =1
+                - retRctTabOpen:
+                    Control: Rectangle@2.3.0
+                    Properties:
+                      Fill: =If(gblTab = "open", clrArmy, Color.Transparent)
+                      BorderThickness: =0
+                      Height: =3
+                      FillPortions: =1
+                - retRctTabLocked:
+                    Control: Rectangle@2.3.0
+                    Properties:
+                      Fill: =If(gblTab = "locked", clrArmy, Color.Transparent)
+                      BorderThickness: =0
+                      Height: =3
+                      FillPortions: =1
+                - retRctTabMine:
+                    Control: Rectangle@2.3.0
+                    Properties:
+                      Fill: =If(gblTab = "mine", clrArmy, Color.Transparent)
+                      BorderThickness: =0
+                      Height: =3
+                      FillPortions: =1
+            - retRctTabBase:
+                Control: Rectangle@2.3.0
+                Properties:
+                  Fill: =clrLine
+                  BorderThickness: =0
+                  Height: =1
+        - retLblEmpty:
+            Control: Label@2.5.1
+            Properties:
+              Text: ="Nothing here right now."
+              Font: =Font.'Segoe UI'
+              Size: =10.5
+              Color: =clrMuted
+              FontWeight: =FontWeight.Normal
+              Wrap: =true
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Align: =Align.Center
+              Height: =60
+              Visible: =CountRows(retgalReturns.AllItems) = 0
+        - retGalReturns:
+            Control: Gallery@2.15.0
+            Variant: BrowseLayout_Vertical_TwoTextOneImageVariant_ver5.0
+            Properties:
+              Items: |-
+                =Switch(
+                    gblTab,
+                    "todo", Filter(colReturns As r, !(r.Status.Value = "Locked" || r.ClosesAt < Now()) && (IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = gblMe.ID)) || (gblMe.Role.Value = "Section comd" && r.ClosesAt < DateAdd(Now(), 3, TimeUnit.Days) && CountRows(Filter(colMembers As m, m.Section.Value = gblMe.Section.Value && IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = m.ID)))) > 0))),
+                    "open", Filter(colReturns As r, !(r.Status.Value = "Locked" || r.ClosesAt < Now())),
+                    "locked", Filter(colReturns As r, (r.Status.Value = "Locked" || r.ClosesAt < Now())),
+                    "mine", Filter(colReturns As r, !IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = gblMe.ID)))
+                )
+              TemplateSize: =150
+              TemplatePadding: =0
+              WrapCount: =If(Parent.Width >= 700, 2, 1)
+              ShowScrollbar: =true
+              Fill: =Color.Transparent
+              BorderThickness: =0
+              FillPortions: =1
+              AccessibleLabel: ="Returns"
+            Children:
+            - retConItemWrap:
+                Control: GroupContainer@1.3.0
+                Variant: ManualLayout
+                Properties:
+                  Fill: =Color.Transparent
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  X: =0
+                  Y: =0
+                  Width: =Parent.TemplateWidth
+                  Height: =Parent.TemplateHeight
+                Children:
+                - retConItem:
+                    Control: GroupContainer@1.3.0
+                    Variant: AutoLayout
+                    Properties:
+                      LayoutDirection: =LayoutDirection.Vertical
+                      LayoutGap: =4
+                      LayoutAlignItems: =LayoutAlignItems.Stretch
+                      Fill: =Color.White
+                      DropShadow: =DropShadow.None
+                      BorderThickness: =1
+                      PaddingTop: =12
+                      PaddingRight: =14
+                      PaddingBottom: =12
+                      PaddingLeft: =14
+                      BorderColor: =clrLine
+                      RadiusTopLeft: =14
+                      RadiusTopRight: =14
+                      RadiusBottomLeft: =14
+                      RadiusBottomRight: =14
+                      X: =6
+                      Y: =6
+                      Width: =Parent.Width - 12
+                      Height: =Parent.Height - 12
+                    Children:
+                    - retConItemTop:
+                        Control: GroupContainer@1.3.0
+                        Variant: AutoLayout
+                        Properties:
+                          LayoutDirection: =LayoutDirection.Horizontal
+                          LayoutGap: =8
+                          LayoutAlignItems: =LayoutAlignItems.Center
+                          Fill: =Color.Transparent
+                          DropShadow: =DropShadow.None
+                          BorderThickness: =0
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          Height: =22
+                        Children:
+                        - retLblItemTag:
+                            Control: GroupContainer@1.3.0
+                            Variant: AutoLayout
+                            Properties:
+                              LayoutDirection: =LayoutDirection.Vertical
+                              LayoutGap: =0
+                              LayoutAlignItems: =LayoutAlignItems.Stretch
+                              Fill: =If((ThisItem.Status.Value = "Locked" || ThisItem.ClosesAt < Now()), clrLocked, clrTint)
+                              DropShadow: =DropShadow.None
+                              BorderThickness: =0
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              Width: =82
+                              Height: =20
+                              LayoutJustifyContent: =LayoutJustifyContent.Center
+                              RadiusTopLeft: =10.0
+                              RadiusTopRight: =10.0
+                              RadiusBottomLeft: =10.0
+                              RadiusBottomRight: =10.0
+                            Children:
+                            - retLblItemTagText:
+                                Control: Label@2.5.1
+                                Properties:
+                                  Text: =If(gblTab = "mine", "ANSWERED", (ThisItem.Status.Value = "Locked" || ThisItem.ClosesAt < Now()), "LOCKED", Upper(ThisItem.Kind.Value))
+                                  Font: =Font.'Segoe UI'
+                                  Size: =7.5
+                                  Color: =If((ThisItem.Status.Value = "Locked" || ThisItem.ClosesAt < Now()), clrStrong, clrArmy)
+                                  FontWeight: =FontWeight.Bold
+                                  Wrap: =false
+                                  PaddingTop: =0
+                                  PaddingRight: =0
+                                  PaddingBottom: =0
+                                  PaddingLeft: =0
+                                  Align: =Align.Center
+                                  Height: =20
+                        - retLblItemDue:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: =If((ThisItem.Status.Value = "Locked" || ThisItem.ClosesAt < Now()), If(ThisItem.Status.Value = "Locked", "Roll-up ready", "Closed"), DateDiff(Now(), ThisItem.ClosesAt, TimeUnit.Days) <= 3, "Closes " & Text(ThisItem.ClosesAt, "ddd hh:mm"), "Closes " & Text(ThisItem.ClosesAt, "d mmm"))
+                              Font: =Font.'Segoe UI'
+                              Size: =9
+                              Color: =If((!(ThisItem.Status.Value = "Locked" || ThisItem.ClosesAt < Now()) && ThisItem.ClosesAt < DateAdd(Now(), 3, TimeUnit.Days)), clrWarn, clrMuted)
+                              FontWeight: =FontWeight.Semibold
+                              Wrap: =false
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              Align: =Align.Right
+                              FillPortions: =1
+                              Height: =20
+                    - retLblItemTitle:
+                        Control: Label@2.5.1
+                        Properties:
+                          Text: =ThisItem.Title
+                          Font: =Font.'Segoe UI'
+                          Size: =11.5
+                          Color: =clrText
+                          FontWeight: =FontWeight.Bold
+                          Wrap: =true
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          Height: =40
+                          VerticalAlign: =VerticalAlign.Top
+                    - retLblItemMeta:
+                        Control: Label@2.5.1
+                        Properties:
+                          Text: |-
+                            =If(
+                                gblTab = "mine",
+                                    "You answered: " & LookUp(colOptions, ID = LookUp(colResponses, ReturnID = ThisItem.ID && MemberID = gblMe.ID).OptionID, Title),
+                                (ThisItem.Status.Value = "Locked" || ThisItem.ClosesAt < Now()),
+                                    ThisItem.Owner & " · Locked " & Text(Coalesce(ThisItem.LockedAt, ThisItem.ClosesAt), "d mmm"),
+                                ThisItem.Owner & " · " & ThisItem.Audience & If(ThisItem.Questions > 1, " · " & ThisItem.Questions & " questions", "") &
+                                    If(gblTab = "todo", If(IsBlank(LookUp(colResponses, ReturnID = ThisItem.ID && MemberID = gblMe.ID)), " · You haven't answered", " · You owe " & gblMe.Section.Value), "")
+                            )
+                          Font: =Font.'Segoe UI'
+                          Size: =9
+                          Color: =clrMuted
+                          FontWeight: =FontWeight.Normal
+                          Wrap: =false
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          Height: =18
+                    - retConItemProg:
+                        Control: GroupContainer@1.3.0
+                        Variant: AutoLayout
+                        Properties:
+                          LayoutDirection: =LayoutDirection.Horizontal
+                          LayoutGap: =10
+                          LayoutAlignItems: =LayoutAlignItems.Center
+                          Fill: =Color.Transparent
+                          DropShadow: =DropShadow.None
+                          BorderThickness: =0
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          Height: =22
+                        Children:
+                        - retConItemBar:
+                            Control: GroupContainer@1.3.0
+                            Variant: AutoLayout
+                            Properties:
+                              LayoutDirection: =LayoutDirection.Vertical
+                              LayoutGap: =0
+                              LayoutAlignItems: =LayoutAlignItems.Stretch
+                              Fill: =clrHair
+                              DropShadow: =DropShadow.None
+                              BorderThickness: =0
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              Height: =6
+                              RadiusTopLeft: =3.0
+                              RadiusTopRight: =3.0
+                              RadiusBottomLeft: =3.0
+                              RadiusBottomRight: =3.0
+                              FillPortions: =1
+                              AlignInContainer: =AlignInContainer.Center
+                            Children:
+                            - retConItemBarFill:
+                                Control: Rectangle@2.3.0
+                                Properties:
+                                  Fill: =If((ThisItem.Status.Value = "Locked" || ThisItem.ClosesAt < Now()), ColorValue("#7A8270"), clrArmy)
+                                  BorderThickness: =0
+                                  Height: =6
+                                  Width: =Max(0, Parent.Width * Min(1, CountRows(Filter(colResponses, ReturnID = ThisItem.ID)) / Max(1, CountRows(colMembers))))
+                                  AlignInContainer: =AlignInContainer.Start
+                        - retLblItemProg:
+                            Control: Label@2.5.1
+                            Properties:
+                              Text: =CountRows(Filter(colResponses, ReturnID = ThisItem.ID)) & " / " & CountRows(colMembers)
+                              Font: =Font.'Segoe UI'
+                              Size: =9
+                              Color: =clrStrong
+                              FontWeight: =FontWeight.Bold
+                              Wrap: =true
+                              PaddingTop: =0
+                              PaddingRight: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              Align: =Align.Right
+                              Width: =56
+                              Height: =20
+                - retBtnItem:
+                    Control: Classic/Button@2.2.0
+                    Properties:
+                      Text: =""
+                      OnSelect: |-
+                        =Set(gblReturn, ThisItem);
+                        Set(gblSect, "All");
+                        If(
+                            (ThisItem.Status.Value = "Locked" || ThisItem.ClosesAt < Now()), Navigate(scrRollup, ScreenTransition.None),
+                            IsBlank(LookUp(colResponses, ReturnID = ThisItem.ID && MemberID = gblMe.ID)), Set(gblShowCard, true); Navigate(scrChat, ScreenTransition.None),
+                            Navigate(scrOutstanding, ScreenTransition.None)
+                        )
+                      Font: =Font.'Segoe UI'
+                      Size: =11
+                      FontWeight: =FontWeight.Semibold
+                      Fill: =Color.Transparent
+                      Color: =Color.White
+                      BorderColor: =Color.Transparent
+                      BorderThickness: =1
+                      HoverFill: =clrHair
+                      HoverColor: =Color.White
+                      HoverBorderColor: =Color.Transparent
+                      PressedFill: =clrTint
+                      PressedColor: =Color.White
+                      PressedBorderColor: =Color.Transparent
+                      FocusedBorderColor: =clrArmy
+                      FocusedBorderThickness: =3
+                      Height: =Parent.Height - 12
+                      RadiusTopLeft: =10
+                      RadiusTopRight: =10
+                      RadiusBottomLeft: =10
+                      RadiusBottomRight: =10
+                      PaddingTop: =0
+                      PaddingRight: =12
+                      PaddingBottom: =0
+                      PaddingLeft: =12
+                      X: =6
+                      Y: =6
+                      Width: =Parent.Width - 12
+                      AccessibleLabel: =ThisItem.Title
+                      Visible: =true
+    - retConNavBottom:
+        Control: GroupContainer@1.3.0
+        Variant: AutoLayout
+        Properties:
+          LayoutDirection: =LayoutDirection.Vertical
+          LayoutGap: =0
+          LayoutAlignItems: =LayoutAlignItems.Stretch
+          Fill: =Color.White
+          DropShadow: =DropShadow.None
+          BorderThickness: =0
+          PaddingTop: =0
+          PaddingRight: =0
+          PaddingBottom: =0
+          PaddingLeft: =0
+          Height: =65
+          Visible: =!nfWide
+        Children:
+        - retRctNavLine:
+            Control: Rectangle@2.3.0
+            Properties:
+              Fill: =clrLine
+              BorderThickness: =0
+              Height: =1
+        - retConNavTabs:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Horizontal
+              LayoutGap: =0
+              LayoutAlignItems: =LayoutAlignItems.Stretch
+              Fill: =Color.White
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Height: =64
+            Children:
+            - retConNavChat:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =0
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =Color.Transparent
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =6
+                  PaddingRight: =0
+                  PaddingBottom: =6
+                  PaddingLeft: =0
+                  FillPortions: =1
+                  Visible: =true
+                  LayoutJustifyContent: =LayoutJustifyContent.Center
+                Children:
+                - retIcoNavChat:
+                    Control: Classic/Icon@2.5.0
+                    Properties:
+                      Icon: =Icon.Message
+                      Color: =clrMuted
+                      Height: =30
+                      Width: =30
+                      OnSelect: =Navigate(scrChat, ScreenTransition.None)
+                      PaddingTop: =4
+                      PaddingRight: =4
+                      PaddingBottom: =4
+                      PaddingLeft: =4
+                      AlignInContainer: =AlignInContainer.Center
+                - retLblNavChat:
+                    Control: Label@2.5.1
+                    Properties:
+                      Text: ="Chat"
+                      Font: =Font.'Segoe UI'
+                      Size: =8.5
+                      Color: =clrMuted
+                      FontWeight: =FontWeight.Normal
+                      Wrap: =true
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      Align: =Align.Center
+                      Height: =18
+                      OnSelect: =Navigate(scrChat, ScreenTransition.None)
+            - retConNavReturns:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =0
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =Color.Transparent
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =6
+                  PaddingRight: =0
+                  PaddingBottom: =6
+                  PaddingLeft: =0
+                  FillPortions: =1
+                  Visible: =true
+                  LayoutJustifyContent: =LayoutJustifyContent.Center
+                Children:
+                - retIcoNavReturns:
+                    Control: Classic/Icon@2.5.0
+                    Properties:
+                      Icon: =Icon.DockCheckProperties
+                      Color: =clrArmy
+                      Height: =30
+                      Width: =30
+                      OnSelect: =Navigate(scrReturns, ScreenTransition.None)
+                      PaddingTop: =4
+                      PaddingRight: =4
+                      PaddingBottom: =4
+                      PaddingLeft: =4
+                      AlignInContainer: =AlignInContainer.Center
+                - retLblNavReturns:
+                    Control: Label@2.5.1
+                    Properties:
+                      Text: ="Returns"
+                      Font: =Font.'Segoe UI'
+                      Size: =8.5
+                      Color: =clrArmy
+                      FontWeight: =FontWeight.Bold
+                      Wrap: =true
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      Align: =Align.Center
+                      Height: =18
+                      OnSelect: =Navigate(scrReturns, ScreenTransition.None)
+                - retConNavBadge:
+                    Control: GroupContainer@1.3.0
+                    Variant: AutoLayout
+                    Properties:
+                      LayoutDirection: =LayoutDirection.Vertical
+                      LayoutGap: =0
+                      LayoutAlignItems: =LayoutAlignItems.Stretch
+                      Fill: =clrBadge
+                      DropShadow: =DropShadow.None
+                      BorderThickness: =0
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      Width: =26
+                      Height: =16
+                      LayoutJustifyContent: =LayoutJustifyContent.Center
+                      RadiusTopLeft: =8.0
+                      RadiusTopRight: =8.0
+                      RadiusBottomLeft: =8.0
+                      RadiusBottomRight: =8.0
+                      Visible: =CountRows(Filter(colReturns As r, !(r.Status.Value = "Locked" || r.ClosesAt < Now()) && (IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = gblMe.ID)) || (gblMe.Role.Value = "Section comd" && r.ClosesAt < DateAdd(Now(), 3, TimeUnit.Days) && CountRows(Filter(colMembers As m, m.Section.Value = gblMe.Section.Value && IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = m.ID)))) > 0)))) > 0
+                      AlignInContainer: =AlignInContainer.Center
+                    Children:
+                    - retConNavBadgeText:
+                        Control: Label@2.5.1
+                        Properties:
+                          Text: =CountRows(Filter(colReturns As r, !(r.Status.Value = "Locked" || r.ClosesAt < Now()) && (IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = gblMe.ID)) || (gblMe.Role.Value = "Section comd" && r.ClosesAt < DateAdd(Now(), 3, TimeUnit.Days) && CountRows(Filter(colMembers As m, m.Section.Value = gblMe.Section.Value && IsBlank(LookUp(colResponses, ReturnID = r.ID && MemberID = m.ID)))) > 0))))
+                          Font: =Font.'Segoe UI'
+                          Size: =7.5
+                          Color: =Color.White
+                          FontWeight: =FontWeight.Bold
+                          Wrap: =false
+                          PaddingTop: =0
+                          PaddingRight: =0
+                          PaddingBottom: =0
+                          PaddingLeft: =0
+                          Align: =Align.Center
+                          Height: =16
+            - retConNavAdmin:
+                Control: GroupContainer@1.3.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =0
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  Fill: =Color.Transparent
+                  DropShadow: =DropShadow.None
+                  BorderThickness: =0
+                  PaddingTop: =6
+                  PaddingRight: =0
+                  PaddingBottom: =6
+                  PaddingLeft: =0
+                  FillPortions: =1
+                  Visible: =gblMe.Role.Value = "Admin"
+                  LayoutJustifyContent: =LayoutJustifyContent.Center
+                Children:
+                - retIcoNavAdmin:
+                    Control: Classic/Icon@2.5.0
+                    Properties:
+                      Icon: =Icon.Settings
+                      Color: =clrMuted
+                      Height: =30
+                      Width: =30
+                      OnSelect: =Navigate(scrAdmin, ScreenTransition.None)
+                      PaddingTop: =4
+                      PaddingRight: =4
+                      PaddingBottom: =4
+                      PaddingLeft: =4
+                      AlignInContainer: =AlignInContainer.Center
+                - retLblNavAdmin:
+                    Control: Label@2.5.1
+                    Properties:
+                      Text: ="Admin"
+                      Font: =Font.'Segoe UI'
+                      Size: =8.5
+                      Color: =clrMuted
+                      FontWeight: =FontWeight.Normal
+                      Wrap: =true
+                      PaddingTop: =0
+                      PaddingRight: =0
+                      PaddingBottom: =0
+                      PaddingLeft: =0
+                      Align: =Align.Center
+                      Height: =18
+                      OnSelect: =Navigate(scrAdmin, ScreenTransition.None)
+- retConNew:
+    Control: GroupContainer@1.3.0
+    Variant: AutoLayout
+    Properties:
+      LayoutDirection: =LayoutDirection.Vertical
+      LayoutGap: =0
+      LayoutAlignItems: =LayoutAlignItems.Stretch
+      Fill: =RGBA(18, 39, 27, 0.55)
+      DropShadow: =DropShadow.None
+      BorderThickness: =0
+      PaddingTop: =0
+      PaddingRight: =0
+      PaddingBottom: =0
+      PaddingLeft: =0
+      X: =0
+      Y: =0
+      Width: =Parent.Width
+      Height: =Parent.Height
+      Visible: =gblShowNew
+    Children:
+    - retConNewSpacer:
+        Control: GroupContainer@1.3.0
+        Variant: AutoLayout
+        Properties:
+          LayoutDirection: =LayoutDirection.Vertical
+          LayoutGap: =0
+          LayoutAlignItems: =LayoutAlignItems.Stretch
+          Fill: =Color.Transparent
+          DropShadow: =DropShadow.None
+          BorderThickness: =0
+          PaddingTop: =0
+          PaddingRight: =0
+          PaddingBottom: =0
+          PaddingLeft: =0
+          FillPortions: =1
+        Children: []
+    - retConNewSheet:
+        Control: GroupContainer@1.3.0
+        Variant: AutoLayout
+        Properties:
+          LayoutDirection: =LayoutDirection.Vertical
+          LayoutGap: =12
+          LayoutAlignItems: =LayoutAlignItems.Stretch
+          Fill: =Color.White
+          DropShadow: =DropShadow.None
+          BorderThickness: =0
+          PaddingTop: =18
+          PaddingRight: =16
+          PaddingBottom: =22
+          PaddingLeft: =16
+          RadiusTopLeft: =16
+          RadiusTopRight: =16
+          RadiusBottomLeft: =16
+          RadiusBottomRight: =16
+          AlignInContainer: =If(nfWide, AlignInContainer.Center, AlignInContainer.Stretch)
+          Width: =Min(520, Parent.Width)
+          Height: =560
+        Children:
+        - retConNewTitle:
+            Control: Label@2.5.1
+            Properties:
+              Text: =If(IsBlank(gblNewTpl), "New return or poll", "New " & Lower(gblNewTpl.Name) & " return")
+              Font: =Font.'Segoe UI'
+              Size: =14
+              Color: =clrText
+              FontWeight: =FontWeight.Bold
+              Wrap: =false
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Height: =28
+        - retLblNewTitleL:
+            Control: Label@2.5.1
+            Properties:
+              Text: ="Title"
+              Font: =Font.'Segoe UI'
+              Size: =9
+              Color: =clrStrong
+              FontWeight: =FontWeight.Bold
+              Wrap: =true
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Height: =18
+        - retTxtNewTitle:
+            Control: Classic/TextInput@2.3.2
+            Properties:
+              HintText: ="e.g. Availability — Ex Northern Pine"
+              Default: =Coalesce(gblNewTpl.Title, "")
+              Font: =Font.'Segoe UI'
+              Size: =11
+              Color: =clrText
+              Fill: =ColorValue("#F8F9F5")
+              BorderColor: =clrLine2
+              BorderThickness: =1
+              FocusedBorderColor: =clrArmy
+              FocusedBorderThickness: =2
+              Height: =44
+              RadiusTopLeft: =10
+              RadiusTopRight: =10
+              RadiusBottomLeft: =10
+              RadiusBottomRight: =10
+              PaddingTop: =0
+              PaddingRight: =14
+              PaddingBottom: =0
+              PaddingLeft: =14
+              AccessibleLabel: ="Title"
+        - retLblNewKindL:
+            Control: Label@2.5.1
+            Properties:
+              Text: ="Type"
+              Font: =Font.'Segoe UI'
+              Size: =9
+              Color: =clrStrong
+              FontWeight: =FontWeight.Bold
+              Wrap: =true
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Height: =18
+        - retConNewKind:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Horizontal
+              LayoutGap: =8
+              LayoutAlignItems: =LayoutAlignItems.Stretch
+              Fill: =Color.Transparent
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Height: =40
+            Children:
+            - retBtnKindReturn:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  Text: ="Return"
+                  OnSelect: =Set(gblNewKind, "Return")
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  FontWeight: =FontWeight.Semibold
+                  Fill: =If(gblNewKind = "Return", clrArmy, Color.White)
+                  Color: =If(gblNewKind = "Return", Color.White, clrStrong)
+                  BorderColor: =clrLine2
+                  BorderThickness: =1
+                  HoverFill: =ColorFade(If(gblNewKind = "Return", clrArmy, Color.White), -10%)
+                  HoverColor: =If(gblNewKind = "Return", Color.White, clrStrong)
+                  HoverBorderColor: =clrLine2
+                  PressedFill: =ColorFade(If(gblNewKind = "Return", clrArmy, Color.White), -20%)
+                  PressedColor: =Color.White
+                  PressedBorderColor: =clrLine2
+                  FocusedBorderColor: =clrArmy
+                  FocusedBorderThickness: =3
+                  Height: =40
+                  RadiusTopLeft: =20
+                  RadiusTopRight: =20
+                  RadiusBottomLeft: =20
+                  RadiusBottomRight: =20
+                  PaddingTop: =0
+                  PaddingRight: =12
+                  PaddingBottom: =0
+                  PaddingLeft: =12
+                  FillPortions: =1
+            - retBtnKindPoll:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  Text: ="Poll"
+                  OnSelect: =Set(gblNewKind, "Poll")
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  FontWeight: =FontWeight.Semibold
+                  Fill: =If(gblNewKind = "Poll", clrArmy, Color.White)
+                  Color: =If(gblNewKind = "Poll", Color.White, clrStrong)
+                  BorderColor: =clrLine2
+                  BorderThickness: =1
+                  HoverFill: =ColorFade(If(gblNewKind = "Poll", clrArmy, Color.White), -10%)
+                  HoverColor: =If(gblNewKind = "Poll", Color.White, clrStrong)
+                  HoverBorderColor: =clrLine2
+                  PressedFill: =ColorFade(If(gblNewKind = "Poll", clrArmy, Color.White), -20%)
+                  PressedColor: =Color.White
+                  PressedBorderColor: =clrLine2
+                  FocusedBorderColor: =clrArmy
+                  FocusedBorderThickness: =3
+                  Height: =40
+                  RadiusTopLeft: =20
+                  RadiusTopRight: =20
+                  RadiusBottomLeft: =20
+                  RadiusBottomRight: =20
+                  PaddingTop: =0
+                  PaddingRight: =12
+                  PaddingBottom: =0
+                  PaddingLeft: =12
+                  FillPortions: =1
+            - retBtnKindReport:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  Text: ="Report"
+                  OnSelect: =Set(gblNewKind, "Report")
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  FontWeight: =FontWeight.Semibold
+                  Fill: =If(gblNewKind = "Report", clrArmy, Color.White)
+                  Color: =If(gblNewKind = "Report", Color.White, clrStrong)
+                  BorderColor: =clrLine2
+                  BorderThickness: =1
+                  HoverFill: =ColorFade(If(gblNewKind = "Report", clrArmy, Color.White), -10%)
+                  HoverColor: =If(gblNewKind = "Report", Color.White, clrStrong)
+                  HoverBorderColor: =clrLine2
+                  PressedFill: =ColorFade(If(gblNewKind = "Report", clrArmy, Color.White), -20%)
+                  PressedColor: =Color.White
+                  PressedBorderColor: =clrLine2
+                  FocusedBorderColor: =clrArmy
+                  FocusedBorderThickness: =3
+                  Height: =40
+                  RadiusTopLeft: =20
+                  RadiusTopRight: =20
+                  RadiusBottomLeft: =20
+                  RadiusBottomRight: =20
+                  PaddingTop: =0
+                  PaddingRight: =12
+                  PaddingBottom: =0
+                  PaddingLeft: =12
+                  FillPortions: =1
+        - retLblNewOptsL:
+            Control: Label@2.5.1
+            Properties:
+              Text: ="Options, one per line"
+              Font: =Font.'Segoe UI'
+              Size: =9
+              Color: =clrStrong
+              FontWeight: =FontWeight.Bold
+              Wrap: =true
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Height: =18
+        - retTxtNewOpts:
+            Control: Classic/TextInput@2.3.2
+            Properties:
+              HintText: ="Yes / No"
+              Default: =Coalesce(gblNewTpl.Options, "")
+              Font: =Font.'Segoe UI'
+              Size: =11
+              Color: =clrText
+              Fill: =ColorValue("#F8F9F5")
+              BorderColor: =clrLine2
+              BorderThickness: =1
+              FocusedBorderColor: =clrArmy
+              FocusedBorderThickness: =2
+              Height: =110
+              RadiusTopLeft: =10
+              RadiusTopRight: =10
+              RadiusBottomLeft: =10
+              RadiusBottomRight: =10
+              PaddingTop: =10
+              PaddingRight: =14
+              PaddingBottom: =10
+              PaddingLeft: =14
+              Mode: =TextMode.MultiLine
+              AccessibleLabel: ="Options, one per line"
+        - retLblNewDaysL:
+            Control: Label@2.5.1
+            Properties:
+              Text: ="Closes at 21:00 in · " & Text(DateAdd(Today(), gblNewDays, TimeUnit.Days), "ddd d mmm")
+              Font: =Font.'Segoe UI'
+              Size: =9
+              Color: =clrStrong
+              FontWeight: =FontWeight.Bold
+              Wrap: =true
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Height: =18
+        - retConNewDays:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Horizontal
+              LayoutGap: =8
+              LayoutAlignItems: =LayoutAlignItems.Stretch
+              Fill: =Color.Transparent
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Height: =40
+            Children:
+            - retBtnDays1:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  Text: ="1 d"
+                  OnSelect: =Set(gblNewDays, 1)
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  FontWeight: =FontWeight.Semibold
+                  Fill: =If(gblNewDays = 1, clrArmy, Color.White)
+                  Color: =If(gblNewDays = 1, Color.White, clrStrong)
+                  BorderColor: =clrLine2
+                  BorderThickness: =1
+                  HoverFill: =ColorFade(If(gblNewDays = 1, clrArmy, Color.White), -10%)
+                  HoverColor: =If(gblNewDays = 1, Color.White, clrStrong)
+                  HoverBorderColor: =clrLine2
+                  PressedFill: =ColorFade(If(gblNewDays = 1, clrArmy, Color.White), -20%)
+                  PressedColor: =Color.White
+                  PressedBorderColor: =clrLine2
+                  FocusedBorderColor: =clrArmy
+                  FocusedBorderThickness: =3
+                  Height: =40
+                  RadiusTopLeft: =20
+                  RadiusTopRight: =20
+                  RadiusBottomLeft: =20
+                  RadiusBottomRight: =20
+                  PaddingTop: =0
+                  PaddingRight: =12
+                  PaddingBottom: =0
+                  PaddingLeft: =12
+                  FillPortions: =1
+            - retBtnDays2:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  Text: ="2 d"
+                  OnSelect: =Set(gblNewDays, 2)
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  FontWeight: =FontWeight.Semibold
+                  Fill: =If(gblNewDays = 2, clrArmy, Color.White)
+                  Color: =If(gblNewDays = 2, Color.White, clrStrong)
+                  BorderColor: =clrLine2
+                  BorderThickness: =1
+                  HoverFill: =ColorFade(If(gblNewDays = 2, clrArmy, Color.White), -10%)
+                  HoverColor: =If(gblNewDays = 2, Color.White, clrStrong)
+                  HoverBorderColor: =clrLine2
+                  PressedFill: =ColorFade(If(gblNewDays = 2, clrArmy, Color.White), -20%)
+                  PressedColor: =Color.White
+                  PressedBorderColor: =clrLine2
+                  FocusedBorderColor: =clrArmy
+                  FocusedBorderThickness: =3
+                  Height: =40
+                  RadiusTopLeft: =20
+                  RadiusTopRight: =20
+                  RadiusBottomLeft: =20
+                  RadiusBottomRight: =20
+                  PaddingTop: =0
+                  PaddingRight: =12
+                  PaddingBottom: =0
+                  PaddingLeft: =12
+                  FillPortions: =1
+            - retBtnDays3:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  Text: ="3 d"
+                  OnSelect: =Set(gblNewDays, 3)
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  FontWeight: =FontWeight.Semibold
+                  Fill: =If(gblNewDays = 3, clrArmy, Color.White)
+                  Color: =If(gblNewDays = 3, Color.White, clrStrong)
+                  BorderColor: =clrLine2
+                  BorderThickness: =1
+                  HoverFill: =ColorFade(If(gblNewDays = 3, clrArmy, Color.White), -10%)
+                  HoverColor: =If(gblNewDays = 3, Color.White, clrStrong)
+                  HoverBorderColor: =clrLine2
+                  PressedFill: =ColorFade(If(gblNewDays = 3, clrArmy, Color.White), -20%)
+                  PressedColor: =Color.White
+                  PressedBorderColor: =clrLine2
+                  FocusedBorderColor: =clrArmy
+                  FocusedBorderThickness: =3
+                  Height: =40
+                  RadiusTopLeft: =20
+                  RadiusTopRight: =20
+                  RadiusBottomLeft: =20
+                  RadiusBottomRight: =20
+                  PaddingTop: =0
+                  PaddingRight: =12
+                  PaddingBottom: =0
+                  PaddingLeft: =12
+                  FillPortions: =1
+            - retBtnDays7:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  Text: ="7 d"
+                  OnSelect: =Set(gblNewDays, 7)
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  FontWeight: =FontWeight.Semibold
+                  Fill: =If(gblNewDays = 7, clrArmy, Color.White)
+                  Color: =If(gblNewDays = 7, Color.White, clrStrong)
+                  BorderColor: =clrLine2
+                  BorderThickness: =1
+                  HoverFill: =ColorFade(If(gblNewDays = 7, clrArmy, Color.White), -10%)
+                  HoverColor: =If(gblNewDays = 7, Color.White, clrStrong)
+                  HoverBorderColor: =clrLine2
+                  PressedFill: =ColorFade(If(gblNewDays = 7, clrArmy, Color.White), -20%)
+                  PressedColor: =Color.White
+                  PressedBorderColor: =clrLine2
+                  FocusedBorderColor: =clrArmy
+                  FocusedBorderThickness: =3
+                  Height: =40
+                  RadiusTopLeft: =20
+                  RadiusTopRight: =20
+                  RadiusBottomLeft: =20
+                  RadiusBottomRight: =20
+                  PaddingTop: =0
+                  PaddingRight: =12
+                  PaddingBottom: =0
+                  PaddingLeft: =12
+                  FillPortions: =1
+        - retConNewActs:
+            Control: GroupContainer@1.3.0
+            Variant: AutoLayout
+            Properties:
+              LayoutDirection: =LayoutDirection.Horizontal
+              LayoutGap: =8
+              LayoutAlignItems: =LayoutAlignItems.Stretch
+              Fill: =Color.Transparent
+              DropShadow: =DropShadow.None
+              BorderThickness: =0
+              PaddingTop: =0
+              PaddingRight: =0
+              PaddingBottom: =0
+              PaddingLeft: =0
+              Height: =44
+            Children:
+            - retBtnNewCancel:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  Text: ="Cancel"
+                  OnSelect: =Set(gblShowNew, false)
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  FontWeight: =FontWeight.Semibold
+                  Fill: =Color.White
+                  Color: =clrStrong
+                  BorderColor: =clrLine2
+                  BorderThickness: =1
+                  HoverFill: =ColorFade(Color.White, -10%)
+                  HoverColor: =clrStrong
+                  HoverBorderColor: =clrLine2
+                  PressedFill: =ColorFade(Color.White, -20%)
+                  PressedColor: =clrStrong
+                  PressedBorderColor: =clrLine2
+                  FocusedBorderColor: =clrArmy
+                  FocusedBorderThickness: =3
+                  Height: =44
+                  RadiusTopLeft: =10
+                  RadiusTopRight: =10
+                  RadiusBottomLeft: =10
+                  RadiusBottomRight: =10
+                  PaddingTop: =0
+                  PaddingRight: =12
+                  PaddingBottom: =0
+                  PaddingLeft: =12
+                  FillPortions: =1
+            - retBtnNewPost:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  Text: ="Post to chat"
+                  OnSelect: |-
+                    =With(
+                        {
+                            opts: Filter(ForAll(Split(retTxtNewOpts.Text, Char(10)), {Value: Trim(ThisRecord.Value)}), !IsBlank(Value)),
+                            r: Patch(
+                                Returns, Defaults(Returns),
+                                {
+                                    Title: Trim(retTxtNewTitle.Text),
+                                    Kind: {Value: gblNewKind},
+                                    Owner: gblMe.Title,
+                                    Audience: "Whole company",
+                                    ClosesAt: DateAdd(DateAdd(Today(), gblNewDays, TimeUnit.Days), 21, TimeUnit.Hours),
+                                    Status: {Value: "Open"},
+                                    ChannelID: gblChannel.ID,
+                                    Questions: 1
+                                }
+                            )
+                        },
+                        Collect(colReturns, r);
+                        ForAll(
+                            Sequence(CountRows(opts)) As i,
+                            Collect(colOptions, Patch(ReturnOptions, Defaults(ReturnOptions), {Title: Index(opts, i.Value).Value, ReturnID: r.ID, SortOrder: i.Value}))
+                        );
+                        Collect(colMessages, Patch(ChatMessages, Defaults(ChatMessages), {Title: "New " & Lower(gblNewKind) & ": " & r.Title, ChannelID: gblChannel.ID, ReturnID: r.ID}));
+                        Set(gblReturn, r);
+                        Set(gblShowNew, false);
+                        Reset(retTxtNewTitle); Reset(retTxtNewOpts);
+                        Notify("Posted to " & gblChannel.Title, NotificationType.Success);
+                        Navigate(scrChat, ScreenTransition.None)
+                    )
+                  Font: =Font.'Segoe UI'
+                  Size: =11
+                  FontWeight: =FontWeight.Semibold
+                  Fill: =clrArmy
+                  Color: =Color.White
+                  BorderColor: =clrArmy
+                  BorderThickness: =1
+                  HoverFill: =ColorFade(clrArmy, -10%)
+                  HoverColor: =Color.White
+                  HoverBorderColor: =clrArmy
+                  PressedFill: =ColorFade(clrArmy, -20%)
+                  PressedColor: =Color.White
+                  PressedBorderColor: =clrArmy
+                  FocusedBorderColor: =clrArmy
+                  FocusedBorderThickness: =3
+                  Height: =44
+                  RadiusTopLeft: =10
+                  RadiusTopRight: =10
+                  RadiusBottomLeft: =10
+                  RadiusBottomRight: =10
+                  PaddingTop: =0
+                  PaddingRight: =12
+                  PaddingBottom: =0
+                  PaddingLeft: =12
+                  FillPortions: =1
+                  DisplayMode: =If(IsBlank(Trim(retTxtNewTitle.Text)) || IsBlank(Trim(retTxtNewOpts.Text)), DisplayMode.Disabled, DisplayMode.Edit)
+                  DisabledFill: =clrLine2
+                  DisabledColor: =clrMuted
+    - retConNewSpacer2:
+        Control: GroupContainer@1.3.0
+        Variant: AutoLayout
+        Properties:
+          LayoutDirection: =LayoutDirection.Vertical
+          LayoutGap: =0
+          LayoutAlignItems: =LayoutAlignItems.Stretch
+          Fill: =Color.Transparent
+          DropShadow: =DropShadow.None
+          BorderThickness: =0
+          PaddingTop: =0
+          PaddingRight: =0
+          PaddingBottom: =0
+          PaddingLeft: =0
+          FillPortions: =If(nfWide, 1, 0)
+        Children: []
